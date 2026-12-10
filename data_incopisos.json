@@ -101,7 +101,7 @@
     "dimensions": "32,00x58,00",
     "produto": "SIM 060027",
     "LD": "LA",
-    "saldo": "2,02",
+    "saldo": "0,00",
     "previsao": ""
   },
   {
@@ -115,14 +115,14 @@
     "dimensions": "32,00x58,00",
     "produto": "HD 060063",
     "LD": "LA",
-    "saldo": "0,00",
+    "saldo": "2,02",
     "previsao": ""
   },
   {
     "dimensions": "32,00x58,00",
     "produto": "HD 060077",
     "LD": "LA",
-    "saldo": "139,38",
+    "saldo": "46,46",
     "previsao": ""
   },
   {
@@ -136,7 +136,7 @@
     "dimensions": "32,00x58,00",
     "produto": "HD 060141",
     "LD": "LA",
-    "saldo": "3.229,98",
+    "saldo": "2.648,22",
     "previsao": ""
   },
   {
@@ -199,21 +199,28 @@
     "dimensions": "38,00x74,50",
     "produto": "IPR 938002",
     "LD": "LA",
-    "saldo": "25,74",
+    "saldo": "37,62",
     "previsao": ""
   },
   {
     "dimensions": "38,00x74,50",
     "produto": "IPR 938006",
     "LD": "LA",
-    "saldo": "807,84",
+    "saldo": "803,88",
+    "previsao": ""
+  },
+  {
+    "dimensions": "38,00x74,50",
+    "produto": "IPR 938007",
+    "LD": "LA",
+    "saldo": "1,98",
     "previsao": ""
   },
   {
     "dimensions": "39,00x75,50",
     "produto": "IAC 939.010",
     "LD": "LA",
-    "saldo": "76,22",
+    "saldo": "72,10",
     "previsao": ""
   },
   {
@@ -241,7 +248,7 @@
     "dimensions": "39,00x75,50",
     "produto": "IAC 939013",
     "LD": "LA",
-    "saldo": "201,88",
+    "saldo": "191,58",
     "previsao": ""
   },
   {
@@ -290,7 +297,7 @@
     "dimensions": "45,50x45,50",
     "produto": "linha 045176",
     "LD": "LC",
-    "saldo": "4.381,92",
+    "saldo": "4.120,80",
     "previsao": ""
   },
   {
@@ -311,7 +318,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IAC 960.021",
     "LD": "LA",
-    "saldo": "1.629,32",
+    "saldo": "1.571,13",
     "previsao": ""
   },
   {
@@ -381,7 +388,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IRU 960022",
     "LD": "LA",
-    "saldo": "1.426,92",
+    "saldo": "1.257,41",
     "previsao": ""
   },
   {
@@ -402,14 +409,14 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913003",
     "LD": "LC",
-    "saldo": "3.443,33",
+    "saldo": "3.038,53",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913004",
     "LD": "LC",
-    "saldo": "2.183,39",
+    "saldo": "1.566,07",
     "previsao": ""
   },
   {
@@ -423,7 +430,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913007",
     "LD": "LB",
-    "saldo": "1.862,08",
+    "saldo": "1.214,40",
     "previsao": ""
   },
   {
@@ -437,7 +444,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913011",
     "LD": "LB",
-    "saldo": "349,14",
+    "saldo": "227,70",
     "previsao": ""
   },
   {
@@ -465,28 +472,28 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913017",
     "LD": "LA",
-    "saldo": "3.645,73",
+    "saldo": "3.607,78",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913018",
     "LD": "LA",
-    "saldo": "2.481,93",
+    "saldo": "2.416,15",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913019",
     "LD": "LA",
-    "saldo": "1.525,59",
+    "saldo": "1.419,33",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913020",
     "LD": "LA",
-    "saldo": "1.523,06",
+    "saldo": "1.399,09",
     "previsao": ""
   },
   {
@@ -507,7 +514,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913023",
     "LD": "LA",
-    "saldo": "1.285,24",
+    "saldo": "1.224,52",
     "previsao": ""
   },
   {
@@ -640,7 +647,7 @@
     "dimensions": "56,90x56,90",
     "produto": "RT 090121",
     "LD": "LC",
-    "saldo": "2.431,17",
+    "saldo": "1.632,13",
     "previsao": ""
   },
   {
@@ -710,7 +717,7 @@
     "dimensions": "58,00x58,00",
     "produto": "HD 090042",
     "LD": "LB",
-    "saldo": "160,08",
+    "saldo": "146,16",
     "previsao": ""
   },
   {
@@ -738,7 +745,7 @@
     "dimensions": "58,00x58,00",
     "produto": "HD 090092",
     "LD": "LC",
-    "saldo": "1.937,20",
+    "saldo": "1.269,04",
     "previsao": ""
   },
   {
@@ -780,7 +787,7 @@
     "dimensions": "58,00x58,00",
     "produto": "HD 090122",
     "LD": "LE",
-    "saldo": "0,00",
+    "saldo": "116,00",
     "previsao": ""
   },
   {
@@ -801,28 +808,28 @@
     "dimensions": "74,50x74,50",
     "produto": "IPR 974.010",
     "LD": "LB",
-    "saldo": "4,44",
+    "saldo": "2,22",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
     "produto": "IPR 974.011",
     "LD": "LC",
-    "saldo": "4.750,80",
+    "saldo": "4.322,34",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
     "produto": "IPR 974000",
     "LD": "LC",
-    "saldo": "1.358,64",
+    "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
     "produto": "IPR 974005",
     "LD": "LC",
-    "saldo": "99,90",
+    "saldo": "4.184,70",
     "previsao": ""
   },
   {
@@ -843,7 +850,7 @@
     "dimensions": "74,50x74,50",
     "produto": "IPR 974013",
     "LD": "LC",
-    "saldo": "6,66",
+    "saldo": "3.190,14",
     "previsao": ""
   },
   {
@@ -851,13 +858,6 @@
     "produto": "IPR 974014",
     "LD": "LC",
     "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974019",
-    "LD": "LC",
-    "saldo": "257,52",
     "previsao": ""
   },
   {
@@ -892,7 +892,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975003",
     "LD": "LD",
-    "saldo": "1.892,40",
+    "saldo": "2.984,52",
     "previsao": ""
   },
   {
@@ -913,7 +913,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975008",
     "LD": "LD",
-    "saldo": "3.985,52",
+    "saldo": "2.891,12",
     "previsao": ""
   },
   {
@@ -976,7 +976,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975023",
     "LD": "LD",
-    "saldo": "20,52",
+    "saldo": "18,24",
     "previsao": ""
   },
   {
@@ -990,7 +990,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975026",
     "LD": "LD",
-    "saldo": "2.375,76",
+    "saldo": "1.137,72",
     "previsao": ""
   },
   {
@@ -1004,7 +1004,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IRU 975017",
     "LD": "LE",
-    "saldo": "3.784,80",
+    "saldo": "3.563,64",
     "previsao": ""
   },
   {
@@ -1018,7 +1018,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IRU 975027",
     "LD": "LE",
-    "saldo": "2.669,88",
+    "saldo": "2.665,32",
     "previsao": ""
   },
   {
@@ -1074,7 +1074,7 @@
     "dimensions": "90,50x90,50",
     "produto": "IRU 991009",
     "LD": "LE",
-    "saldo": "SIM",
+    "saldo": "4.797,10",
     "previsao": ""
   },
   {
