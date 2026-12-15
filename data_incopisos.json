@@ -59,7 +59,7 @@
     "dimensions": "31,50x56,90",
     "produto": "RT 060178",
     "LD": "LA",
-    "saldo": "810,84",
+    "saldo": "666,38",
     "previsao": ""
   },
   {
@@ -115,28 +115,28 @@
     "dimensions": "32,00x58,00",
     "produto": "HD 060063",
     "LD": "LA",
-    "saldo": "26,26",
+    "saldo": "2,02",
     "previsao": ""
   },
   {
     "dimensions": "32,00x58,00",
     "produto": "HD 060077",
     "LD": "LA",
-    "saldo": "26,26",
+    "saldo": "14,14",
     "previsao": ""
   },
   {
     "dimensions": "32,00x58,00",
     "produto": "HD 060123",
     "LD": "LA",
-    "saldo": "4.048,08",
+    "saldo": "3.888,50",
     "previsao": ""
   },
   {
     "dimensions": "32,00x58,00",
     "produto": "HD 060141",
     "LD": "LA",
-    "saldo": "2.355,32",
+    "saldo": "2.209,88",
     "previsao": ""
   },
   {
@@ -157,7 +157,7 @@
     "dimensions": "32,00x58,00",
     "produto": "HD 060169",
     "LD": "LA",
-    "saldo": "149,48",
+    "saldo": "143,42",
     "previsao": ""
   },
   {
@@ -204,9 +204,16 @@
   },
   {
     "dimensions": "38,00x74,50",
+    "produto": "IPR 938004",
+    "LD": "LC",
+    "saldo": "69,30",
+    "previsao": ""
+  },
+  {
+    "dimensions": "38,00x74,50",
     "produto": "IPR 938006",
     "LD": "LA",
-    "saldo": "803,88",
+    "saldo": "797,94",
     "previsao": ""
   },
   {
@@ -241,7 +248,7 @@
     "dimensions": "39,00x75,50",
     "produto": "IAC 939013",
     "LD": "LA",
-    "saldo": "191,58",
+    "saldo": "117,42",
     "previsao": ""
   },
   {
@@ -290,12 +297,12 @@
     "dimensions": "45,50x45,50",
     "produto": "linha 045176",
     "LD": "LC",
-    "saldo": "3.598,56",
+    "saldo": "3.468,00",
     "previsao": ""
   },
   {
     "dimensions": "45,50x45,50",
-    "produto": "SIM 045194",
+    "produto": "linha 045191",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
@@ -311,7 +318,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IAC 960.021",
     "LD": "LA",
-    "saldo": "1.518,00",
+    "saldo": "1.431,98",
     "previsao": ""
   },
   {
@@ -381,14 +388,14 @@
     "dimensions": "56,00x113,00",
     "produto": "IRU 960022",
     "LD": "LA",
-    "saldo": "1.252,35",
+    "saldo": "1.022,12",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913001",
     "LD": "LC",
-    "saldo": "SIM",
+    "saldo": "4.564,12",
     "previsao": ""
   },
   {
@@ -402,28 +409,28 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913003",
     "LD": "LC",
-    "saldo": "2.917,09",
+    "saldo": "2.714,69",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913004",
     "LD": "LC",
-    "saldo": "1.358,61",
+    "saldo": "275,77",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913005",
     "LD": "LC",
-    "saldo": "63,25",
+    "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913007",
     "LD": "LB",
-    "saldo": "1.206,81",
+    "saldo": "991,76",
     "previsao": ""
   },
   {
@@ -437,7 +444,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913011",
     "LD": "LB",
-    "saldo": "326,37",
+    "saldo": "22,77",
     "previsao": ""
   },
   {
@@ -458,35 +465,35 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913014",
     "LD": "LB",
-    "saldo": "1.826,66",
+    "saldo": "1.816,54",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913017",
     "LD": "LA",
-    "saldo": "3.554,65",
+    "saldo": "3.521,76",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913018",
     "LD": "LA",
-    "saldo": "2.385,79",
+    "saldo": "2.352,90",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913019",
     "LD": "LA",
-    "saldo": "1.404,15",
+    "saldo": "1.277,65",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
     "produto": "IPR 913020",
     "LD": "LA",
-    "saldo": "1.381,38",
+    "saldo": "1.292,83",
     "previsao": ""
   },
   {
@@ -507,7 +514,7 @@
     "dimensions": "56,00x113,00",
     "produto": "IPR 913023",
     "LD": "LA",
-    "saldo": "1.204,28",
+    "saldo": "1.176,45",
     "previsao": ""
   },
   {
@@ -556,7 +563,7 @@
     "dimensions": "56,90x56,90",
     "produto": "RT 090055",
     "LD": "LD",
-    "saldo": "SIM",
+    "saldo": "2.955,54",
     "previsao": ""
   },
   {
@@ -640,7 +647,7 @@
     "dimensions": "56,90x56,90",
     "produto": "RT 090121",
     "LD": "LC",
-    "saldo": "955,67",
+    "saldo": "363,20",
     "previsao": ""
   },
   {
@@ -661,7 +668,7 @@
     "dimensions": "58,00x58,00",
     "produto": "HD 090098",
     "LD": "LD",
-    "saldo": "914,08",
+    "saldo": "1.248,16",
     "previsao": ""
   },
   {
@@ -703,21 +710,21 @@
     "dimensions": "58,00x58,00",
     "produto": "HD 090040",
     "LD": "LC",
-    "saldo": "1.962,72",
+    "saldo": "1.684,32",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
     "produto": "HD 090042",
     "LD": "LB",
-    "saldo": "146,16",
+    "saldo": "139,20",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
     "produto": "HD 090047",
     "LD": "LD",
-    "saldo": "11,60",
+    "saldo": "88,16",
     "previsao": ""
   },
   {
@@ -738,7 +745,7 @@
     "dimensions": "58,00x58,00",
     "produto": "HD 090092",
     "LD": "LC",
-    "saldo": "1.475,52",
+    "saldo": "1.252,80",
     "previsao": ""
   },
   {
@@ -780,7 +787,7 @@
     "dimensions": "58,00x58,00",
     "produto": "HD 090122",
     "LD": "LE",
-    "saldo": "227,36",
+    "saldo": "4,64",
     "previsao": ""
   },
   {
@@ -808,21 +815,21 @@
     "dimensions": "74,50x74,50",
     "produto": "IPR 974.011",
     "LD": "LC",
-    "saldo": "3.682,98",
+    "saldo": "3.185,70",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
     "produto": "IPR 974000",
     "LD": "LC",
-    "saldo": "0,00",
+    "saldo": "213,12",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
     "produto": "IPR 974005",
     "LD": "LC",
-    "saldo": "939,06",
+    "saldo": "93,24",
     "previsao": ""
   },
   {
@@ -885,14 +892,14 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975003",
     "LD": "LD",
-    "saldo": "2.984,52",
+    "saldo": "1.890,12",
     "previsao": ""
   },
   {
     "dimensions": "75,50x75,50",
     "produto": "IAC 975004",
     "LD": "LD",
-    "saldo": "SIM",
+    "saldo": "2.416,80",
     "previsao": ""
   },
   {
@@ -906,7 +913,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975008",
     "LD": "LD",
-    "saldo": "2.088,56",
+    "saldo": "4.431,92",
     "previsao": ""
   },
   {
@@ -934,7 +941,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975014",
     "LD": "LD",
-    "saldo": "SIM",
+    "saldo": "4.347,96",
     "previsao": ""
   },
   {
@@ -948,7 +955,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975016",
     "LD": "LD",
-    "saldo": "291,84",
+    "saldo": "0,00",
     "previsao": ""
   },
   {
@@ -969,7 +976,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975023",
     "LD": "LD",
-    "saldo": "18,24",
+    "saldo": "15,96",
     "previsao": ""
   },
   {
@@ -983,7 +990,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IAC 975026",
     "LD": "LD",
-    "saldo": "918,84",
+    "saldo": "218,88",
     "previsao": ""
   },
   {
@@ -997,7 +1004,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IRU 975017",
     "LD": "LE",
-    "saldo": "3.782,52",
+    "saldo": "3.125,88",
     "previsao": ""
   },
   {
@@ -1011,7 +1018,7 @@
     "dimensions": "75,50x75,50",
     "produto": "IRU 975027",
     "LD": "LE",
-    "saldo": "620,16",
+    "saldo": "401,28",
     "previsao": ""
   },
   {
@@ -1046,7 +1053,7 @@
     "dimensions": "90,50x90,50",
     "produto": "IAC 991010",
     "LD": "LD",
-    "saldo": "186,20",
+    "saldo": "95,55",
     "previsao": ""
   },
   {
@@ -1067,14 +1074,14 @@
     "dimensions": "90,50x90,50",
     "produto": "IRU 991009",
     "LD": "LE",
-    "saldo": "4.615,80",
+    "saldo": "2.940,00",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
     "produto": "IPR 990003",
     "LD": "LC",
-    "saldo": "279,30",
+    "saldo": "365,05",
     "previsao": ""
   },
   {
