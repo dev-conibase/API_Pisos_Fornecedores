@@ -1,5 +1,13 @@
 [
   {
+    "codigo": "50034",
+    "produto": "- PISO CABERNET RT HD 20X120",
+    "dimensions": "20x120",
+    "maior_lote": 1128.96,
+    "saldo_A": 1128.96,
+    "saldo_B": 70.56
+  },
+  {
     "codigo": "50033",
     "produto": "- PISO CAJA RT HD 20X120",
     "dimensions": "20x120",
@@ -8,24 +16,16 @@
     "saldo_B": 0.0
   },
   {
-    "codigo": "50141",
-    "produto": "- PISO CARVALHO NATURAL ES RT HD 20X120",
+    "codigo": "50142",
+    "produto": "- PISO CARVALHO NATURAL RT HD 20X120",
     "dimensions": "20x120",
     "maior_lote": 70.56,
     "saldo_A": 70.56,
-    "saldo_B": 0.0
+    "saldo_B": 70.56
   },
   {
     "codigo": "50041",
     "produto": "- PISO COPAIBA RT HD 20X120",
-    "dimensions": "20x120",
-    "maior_lote": 70.56,
-    "saldo_A": 70.56,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "50062",
-    "produto": "- PISO CUMARU RT HD 20X120",
     "dimensions": "20x120",
     "maior_lote": 70.56,
     "saldo_A": 70.56,
@@ -43,9 +43,9 @@
     "codigo": "50038",
     "produto": "- PISO PIEMONT RT HD 20X120",
     "dimensions": "20x120",
-    "maior_lote": 3528.0,
-    "saldo_A": 3528.0,
-    "saldo_B": 211.68
+    "maior_lote": 1693.44,
+    "saldo_A": 1693.44,
+    "saldo_B": 0.0
   },
   {
     "codigo": "50040",
@@ -67,8 +67,8 @@
     "codigo": "20007",
     "produto": "- PISO FENIX HD 20X60",
     "dimensions": "20x60",
-    "maior_lote": 630.72,
-    "saldo_A": 1156.32,
+    "maior_lote": 525.6,
+    "saldo_A": 840.96,
     "saldo_B": 315.36
   },
   {
@@ -84,7 +84,7 @@
     "produto": "- PISO FLAMBOYANT MR HD 20X60",
     "dimensions": "20x60",
     "maior_lote": 1471.68,
-    "saldo_A": 1892.16,
+    "saldo_A": 1681.92,
     "saldo_B": 0.0
   },
   {
@@ -116,7 +116,7 @@
     "produto": "- PISO AMENDOA 32",
     "dimensions": null,
     "maior_lote": 5616.0,
-    "saldo_A": 7632.0,
+    "saldo_A": 7488.0,
     "saldo_B": 0.0
   },
   {
@@ -139,8 +139,8 @@
     "codigo": "1261",
     "produto": "- PISO ANTIK CAFE 32",
     "dimensions": null,
-    "maior_lote": 22896.0,
-    "saldo_A": 22896.0,
+    "maior_lote": 22608.0,
+    "saldo_A": 22608.0,
     "saldo_B": 0.0
   },
   {
@@ -172,23 +172,23 @@
     "produto": "- PISO BIANCO 32",
     "dimensions": null,
     "maior_lote": 17568.0,
-    "saldo_A": 19008.0,
+    "saldo_A": 18864.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1441",
     "produto": "- PISO BISOTADO BR 32",
     "dimensions": null,
-    "maior_lote": 8064.0,
-    "saldo_A": 8064.0,
+    "maior_lote": 7920.0,
+    "saldo_A": 7920.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1418",
     "produto": "- PISO BRANCO 32",
     "dimensions": null,
-    "maior_lote": 54000.0,
-    "saldo_A": 70416.0,
+    "maior_lote": 54288.0,
+    "saldo_A": 67536.0,
     "saldo_B": 0.0
   },
   {
@@ -268,7 +268,7 @@
     "produto": "- PISO DHAMA AZUL 32",
     "dimensions": null,
     "maior_lote": 39312.0,
-    "saldo_A": 77184.0,
+    "saldo_A": 76032.0,
     "saldo_B": 144.0
   },
   {
@@ -284,7 +284,7 @@
     "produto": "- PISO DHAMA BRANCO 32",
     "dimensions": null,
     "maior_lote": 14544.0,
-    "saldo_A": 32688.0,
+    "saldo_A": 32544.0,
     "saldo_B": 144.0
   },
   {
@@ -316,7 +316,7 @@
     "produto": "- PISO FLORATA BRANCA 32",
     "dimensions": null,
     "maior_lote": 13392.0,
-    "saldo_A": 20880.0,
+    "saldo_A": 20736.0,
     "saldo_B": 0.0
   },
   {
@@ -356,7 +356,7 @@
     "produto": "- PISO LOTUS BG HD 32",
     "dimensions": null,
     "maior_lote": 8208.0,
-    "saldo_A": 11376.0,
+    "saldo_A": 9216.0,
     "saldo_B": 0.0
   },
   {
@@ -388,7 +388,7 @@
     "produto": "- PISO MAIORCA BR HD 32",
     "dimensions": null,
     "maior_lote": 23472.0,
-    "saldo_A": 31536.0,
+    "saldo_A": 29520.0,
     "saldo_B": 144.0
   },
   {
@@ -467,8 +467,8 @@
     "codigo": "1306",
     "produto": "- PISO TROPICAL BLACK 32",
     "dimensions": null,
-    "maior_lote": 14256.0,
-    "saldo_A": 14256.0,
+    "maior_lote": 12240.0,
+    "saldo_A": 12240.0,
     "saldo_B": 0.0
   },
   {
@@ -483,8 +483,8 @@
     "codigo": "1308",
     "produto": "- PISO TULIPA 32",
     "dimensions": null,
-    "maior_lote": 15120.0,
-    "saldo_A": 15840.0,
+    "maior_lote": 13104.0,
+    "saldo_A": 13824.0,
     "saldo_B": 0.0
   },
   {
@@ -547,56 +547,56 @@
     "codigo": "2017",
     "produto": "- PISO BEGE RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 18470.88,
-    "saldo_A": 18470.88,
+    "maior_lote": 15707.52,
+    "saldo_A": 15707.52,
     "saldo_B": 436.32
   },
   {
     "codigo": "2002",
     "produto": "- PISO BRANCO RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 38250.72,
-    "saldo_A": 100353.6,
-    "saldo_B": 145.44
+    "maior_lote": 36069.12,
+    "saldo_A": 86625.68,
+    "saldo_B": 0.0
   },
   {
     "codigo": "2101",
     "produto": "- PISO DECORA BR RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 9599.04,
-    "saldo_A": 9605.1,
+    "maior_lote": 9162.72,
+    "saldo_A": 9168.78,
     "saldo_B": 0.0
   },
   {
     "codigo": "2066",
     "produto": "- PISO FINALLE RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 40286.88,
-    "saldo_A": 44213.76,
+    "maior_lote": 39123.36,
+    "saldo_A": 42177.6,
     "saldo_B": 0.0
   },
   {
     "codigo": "3636",
     "produto": "- PISO MONT BLANC ACT RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 7853.76,
-    "saldo_A": 7853.76,
+    "maior_lote": 7708.32,
+    "saldo_A": 7708.32,
     "saldo_B": 0.0
   },
   {
     "codigo": "2105",
     "produto": "- PISO NAIROBI RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 10762.56,
-    "saldo_A": 10762.56,
+    "maior_lote": 9744.48,
+    "saldo_A": 9744.48,
     "saldo_B": 0.0
   },
   {
     "codigo": "2070",
     "produto": "- PISO TAIKO BG RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 3781.44,
-    "saldo_A": 3781.44,
+    "maior_lote": 3636.0,
+    "saldo_A": 3636.0,
     "saldo_B": 0.0
   },
   {
@@ -611,16 +611,16 @@
     "codigo": "2071",
     "produto": "- PISO TAIKO MARFIM RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 13525.92,
-    "saldo_A": 13525.92,
+    "maior_lote": 13380.48,
+    "saldo_A": 13380.48,
     "saldo_B": 0.0
   },
   {
     "codigo": "2069",
     "produto": "- PISO TAIKO MR RETIFICADO 33X59",
     "dimensions": "33x59",
-    "maior_lote": 9889.92,
-    "saldo_A": 9889.92,
+    "maior_lote": 9453.6,
+    "saldo_A": 9453.6,
     "saldo_B": 0.0
   },
   {
@@ -660,7 +660,7 @@
     "produto": "- PISO ANDARAI CINZA 34X60",
     "dimensions": "34x60",
     "maior_lote": 16480.8,
-    "saldo_A": 20865.6,
+    "saldo_A": 20563.2,
     "saldo_B": 0.0
   },
   {
@@ -700,15 +700,15 @@
     "produto": "- PISO AQUARELA MR HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 15120.0,
-    "saldo_A": 30996.0,
-    "saldo_B": 0.0
+    "saldo_A": 30693.6,
+    "saldo_B": 151.2
   },
   {
     "codigo": "5985",
     "produto": "- PISO AREIA 34X60",
     "dimensions": "34x60",
-    "maior_lote": 1512.0,
-    "saldo_A": 1512.0,
+    "maior_lote": 1360.8,
+    "saldo_A": 1360.8,
     "saldo_B": 0.0
   },
   {
@@ -723,40 +723,40 @@
     "codigo": "2036",
     "produto": "- PISO ARTESAN BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 18900.0,
-    "saldo_A": 19202.4,
+    "maior_lote": 19051.2,
+    "saldo_A": 19353.6,
     "saldo_B": 0.0
   },
   {
     "codigo": "1915",
     "produto": "- PISO AVILA BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 36136.8,
-    "saldo_A": 36136.8,
+    "maior_lote": 35380.8,
+    "saldo_A": 35380.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "1933",
     "produto": "- PISO AVILA BR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 35683.2,
-    "saldo_A": 36892.8,
+    "maior_lote": 34171.2,
+    "saldo_A": 35078.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "1916",
     "produto": "- PISO AVILA CZ HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 60631.2,
-    "saldo_A": 61689.6,
+    "maior_lote": 59119.2,
+    "saldo_A": 59119.2,
     "saldo_B": 0.0
   },
   {
     "codigo": "2031",
     "produto": "- PISO AVILA ESC HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 15724.8,
-    "saldo_A": 15724.8,
+    "maior_lote": 14817.6,
+    "saldo_A": 14817.6,
     "saldo_B": 0.0
   },
   {
@@ -772,16 +772,16 @@
     "produto": "- PISO AZULEJO BR HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 48837.6,
-    "saldo_A": 68796.0,
+    "saldo_A": 67284.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1979",
     "produto": "- PISO AZULEJO PT HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 2570.4,
-    "saldo_A": 2570.4,
-    "saldo_B": 0.0
+    "maior_lote": 2419.2,
+    "saldo_A": 2419.2,
+    "saldo_B": 302.4
   },
   {
     "codigo": "3624",
@@ -804,7 +804,7 @@
     "produto": "- PISO BILBAO BG HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 5896.8,
-    "saldo_A": 6955.2,
+    "saldo_A": 6804.0,
     "saldo_B": 0.0
   },
   {
@@ -827,16 +827,16 @@
     "codigo": "1967",
     "produto": "- PISO BISOTADO BR 34X60",
     "dimensions": "34x60",
-    "maior_lote": 15422.4,
-    "saldo_A": 15422.4,
+    "maior_lote": 15120.0,
+    "saldo_A": 15120.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "8964",
     "produto": "- PISO BLASEN BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 8618.4,
-    "saldo_A": 8618.4,
+    "maior_lote": 8316.0,
+    "saldo_A": 8316.0,
     "saldo_B": 0.0
   },
   {
@@ -844,7 +844,7 @@
     "produto": "- PISO BLASEN BR HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 17841.6,
-    "saldo_A": 22982.4,
+    "saldo_A": 22377.6,
     "saldo_B": 0.0
   },
   {
@@ -852,8 +852,8 @@
     "produto": "- PISO BRANCO 34X60",
     "dimensions": "34x60",
     "maior_lote": 55490.4,
-    "saldo_A": 61387.2,
-    "saldo_B": 0.0
+    "saldo_A": 96012.0,
+    "saldo_B": 302.4
   },
   {
     "codigo": "2006",
@@ -867,8 +867,8 @@
     "codigo": "3611",
     "produto": "- PISO BRIQUE MR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 756.0,
-    "saldo_A": 756.0,
+    "maior_lote": 604.8,
+    "saldo_A": 604.8,
     "saldo_B": 0.0
   },
   {
@@ -899,8 +899,8 @@
     "codigo": "1973",
     "produto": "- PISO CATAVENTO CL HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 19807.2,
-    "saldo_A": 19807.2,
+    "maior_lote": 19202.4,
+    "saldo_A": 19202.4,
     "saldo_B": 0.0
   },
   {
@@ -923,8 +923,8 @@
     "codigo": "1939",
     "produto": "- PISO COLORAL BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 5896.8,
-    "saldo_A": 5896.8,
+    "maior_lote": 5745.6,
+    "saldo_A": 5745.6,
     "saldo_B": 0.0
   },
   {
@@ -939,24 +939,24 @@
     "codigo": "2023",
     "produto": "- PISO CREARE HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 40824.0,
-    "saldo_A": 41277.6,
+    "maior_lote": 40219.2,
+    "saldo_A": 40219.2,
     "saldo_B": 0.0
   },
   {
     "codigo": "5926",
     "produto": "- PISO DAMASCO HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 604.8,
-    "saldo_A": 604.8,
+    "maior_lote": 302.4,
+    "saldo_A": 302.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "1914",
     "produto": "- PISO DANTE BP HD 34x60",
     "dimensions": "34x60",
-    "maior_lote": 1512.0,
-    "saldo_A": 1663.2,
+    "maior_lote": 907.2,
+    "saldo_A": 1058.4,
     "saldo_B": 0.0
   },
   {
@@ -971,8 +971,8 @@
     "codigo": "5982",
     "produto": "- PISO DECORE MR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 2116.8,
-    "saldo_A": 2116.8,
+    "maior_lote": 1965.6,
+    "saldo_A": 1965.6,
     "saldo_B": 0.0
   },
   {
@@ -1004,31 +1004,31 @@
     "produto": "- PISO DUCALE HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 16480.8,
-    "saldo_A": 21016.8,
+    "saldo_A": 20563.2,
     "saldo_B": 0.0
   },
   {
     "codigo": "3601",
     "produto": "- PISO ELEMENTUS BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 3024.0,
-    "saldo_A": 3024.0,
+    "maior_lote": 2872.8,
+    "saldo_A": 2872.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "1953",
     "produto": "- PISO ELITE CZ HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 35683.2,
-    "saldo_A": 39463.2,
+    "maior_lote": 35532.0,
+    "saldo_A": 39009.6,
     "saldo_B": 0.0
   },
   {
     "codigo": "1962",
     "produto": "- PISO ELITE HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 11793.6,
-    "saldo_A": 11793.6,
+    "maior_lote": 11642.4,
+    "saldo_A": 11642.4,
     "saldo_B": 0.0
   },
   {
@@ -1043,16 +1043,16 @@
     "codigo": "5959",
     "produto": "- PISO FILETE 57 HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 40068.0,
-    "saldo_A": 58212.0,
-    "saldo_B": 0.0
+    "maior_lote": 39312.0,
+    "saldo_A": 54583.2,
+    "saldo_B": 151.2
   },
   {
     "codigo": "5960",
     "produto": "- PISO FILETE 59 HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 9979.2,
-    "saldo_A": 9979.2,
+    "maior_lote": 6804.0,
+    "saldo_A": 6804.0,
     "saldo_B": 0.0
   },
   {
@@ -1075,8 +1075,8 @@
     "codigo": "1851",
     "produto": "- PISO FOREST BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 5745.6,
-    "saldo_A": 5745.6,
+    "maior_lote": 5594.4,
+    "saldo_A": 5594.4,
     "saldo_B": 0.0
   },
   {
@@ -1091,8 +1091,8 @@
     "codigo": "1878",
     "produto": "- PISO FOREST CZ HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 2721.6,
-    "saldo_A": 2721.6,
+    "maior_lote": 2570.4,
+    "saldo_A": 2570.4,
     "saldo_B": 0.0
   },
   {
@@ -1108,15 +1108,15 @@
     "produto": "- PISO FRIGGA CZ HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 34473.6,
-    "saldo_A": 35683.2,
+    "saldo_A": 35532.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "5966",
     "produto": "- PISO FRIGGA HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 3024.0,
-    "saldo_A": 3024.0,
+    "maior_lote": 2721.6,
+    "saldo_A": 2721.6,
     "saldo_B": 0.0
   },
   {
@@ -1147,8 +1147,8 @@
     "codigo": "3630",
     "produto": "- PISO GRIFFE BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 2116.8,
-    "saldo_A": 2116.8,
+    "maior_lote": 1965.6,
+    "saldo_A": 1965.6,
     "saldo_B": 0.0
   },
   {
@@ -1172,7 +1172,7 @@
     "produto": "- PISO HIDRA HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 17690.4,
-    "saldo_A": 34171.2,
+    "saldo_A": 34020.0,
     "saldo_B": 0.0
   },
   {
@@ -1180,23 +1180,23 @@
     "produto": "- PISO ILLUSION HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 33112.8,
-    "saldo_A": 47174.4,
-    "saldo_B": 0.0
+    "saldo_A": 44301.6,
+    "saldo_B": 151.2
   },
   {
     "codigo": "1952",
     "produto": "- PISO JARDINS HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 24645.6,
-    "saldo_A": 27669.6,
+    "saldo_A": 25552.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "1991",
     "produto": "- PISO JASMIM HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 17539.2,
-    "saldo_A": 17690.4,
+    "maior_lote": 17085.6,
+    "saldo_A": 17236.8,
     "saldo_B": 0.0
   },
   {
@@ -1204,7 +1204,7 @@
     "produto": "- PISO LADRILHO HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 17085.6,
-    "saldo_A": 19051.2,
+    "saldo_A": 18900.0,
     "saldo_B": 0.0
   },
   {
@@ -1243,24 +1243,24 @@
     "codigo": "5942",
     "produto": "- PISO MARGARIDA HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 12549.6,
-    "saldo_A": 12549.6,
+    "maior_lote": 12247.2,
+    "saldo_A": 12247.2,
     "saldo_B": 0.0
   },
   {
     "codigo": "8971",
     "produto": "- PISO MARMORE BG HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 38102.4,
-    "saldo_A": 50047.2,
+    "maior_lote": 37195.2,
+    "saldo_A": 48081.6,
     "saldo_B": 0.0
   },
   {
     "codigo": "8956",
     "produto": "- PISO MARMORE BR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 16329.6,
-    "saldo_A": 22377.6,
+    "maior_lote": 15422.4,
+    "saldo_A": 21168.0,
     "saldo_B": 0.0
   },
   {
@@ -1284,7 +1284,7 @@
     "produto": "- PISO MELODIA CINZA 34X60",
     "dimensions": "34x60",
     "maior_lote": 8164.8,
-    "saldo_A": 18900.0,
+    "saldo_A": 18295.2,
     "saldo_B": 0.0
   },
   {
@@ -1299,8 +1299,8 @@
     "codigo": "3589",
     "produto": "- PISO MONT BLANC 34X60",
     "dimensions": "34x60",
-    "maior_lote": 9072.0,
-    "saldo_A": 9374.4,
+    "maior_lote": 8316.0,
+    "saldo_A": 8618.4,
     "saldo_B": 0.0
   },
   {
@@ -1315,8 +1315,8 @@
     "codigo": "5989",
     "produto": "- PISO NEWTON BR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 5745.6,
-    "saldo_A": 5745.6,
+    "maior_lote": 5594.4,
+    "saldo_A": 5594.4,
     "saldo_B": 0.0
   },
   {
@@ -1339,32 +1339,32 @@
     "codigo": "5924",
     "produto": "- PISO OREON BR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 4233.6,
-    "saldo_A": 4233.6,
+    "maior_lote": 4082.4,
+    "saldo_A": 4082.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "5923",
     "produto": "- PISO OREON HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 14515.2,
-    "saldo_A": 14515.2,
+    "maior_lote": 14364.0,
+    "saldo_A": 14364.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "5958",
     "produto": "- PISO ORQUIDEA HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 3780.0,
-    "saldo_A": 3780.0,
+    "maior_lote": 3628.8,
+    "saldo_A": 3628.8,
     "saldo_B": 302.4
   },
   {
     "codigo": "8954",
     "produto": "- PISO PANDORA ES HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 37497.6,
-    "saldo_A": 37497.6,
+    "maior_lote": 36288.0,
+    "saldo_A": 36288.0,
     "saldo_B": 0.0
   },
   {
@@ -1379,8 +1379,8 @@
     "codigo": "3622",
     "produto": "- PISO PLATTA BR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 8769.6,
-    "saldo_A": 8769.6,
+    "maior_lote": 8467.2,
+    "saldo_A": 8467.2,
     "saldo_B": 0.0
   },
   {
@@ -1428,15 +1428,15 @@
     "produto": "- PISO PRISCO BR HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 11340.0,
-    "saldo_A": 15271.2,
+    "saldo_A": 15120.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "3570",
     "produto": "- PISO PRISCO HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 7408.8,
-    "saldo_A": 7408.8,
+    "maior_lote": 7257.6,
+    "saldo_A": 7257.6,
     "saldo_B": 0.0
   },
   {
@@ -1460,7 +1460,7 @@
     "produto": "- PISO SENSE HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 20412.0,
-    "saldo_A": 23587.2,
+    "saldo_A": 23133.6,
     "saldo_B": 0.0
   },
   {
@@ -1468,15 +1468,7 @@
     "produto": "- PISO SNOW HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 11037.6,
-    "saldo_A": 12398.4,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "1924",
-    "produto": "- PISO SOFT CL HD 34X60",
-    "dimensions": "34x60",
-    "maior_lote": 151.2,
-    "saldo_A": 151.2,
+    "saldo_A": 12096.0,
     "saldo_B": 0.0
   },
   {
@@ -1499,8 +1491,8 @@
     "codigo": "3590",
     "produto": "- PISO SPRING HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 9223.2,
-    "saldo_A": 9223.2,
+    "maior_lote": 8316.0,
+    "saldo_A": 8316.0,
     "saldo_B": 0.0
   },
   {
@@ -1508,15 +1500,15 @@
     "produto": "- PISO STAR HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 10886.4,
-    "saldo_A": 14364.0,
+    "saldo_A": 13910.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "1947",
     "produto": "- PISO TIJOLINHO HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 16329.6,
-    "saldo_A": 16329.6,
+    "maior_lote": 16178.4,
+    "saldo_A": 16178.4,
     "saldo_B": 0.0
   },
   {
@@ -1524,8 +1516,8 @@
     "produto": "- PISO TIJOLO 57 HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 27972.0,
-    "saldo_A": 42336.0,
-    "saldo_B": 151.2
+    "saldo_A": 41277.6,
+    "saldo_B": 0.0
   },
   {
     "codigo": "5988",
@@ -1556,16 +1548,16 @@
     "produto": "- PISO VISION HD 34X60",
     "dimensions": "34x60",
     "maior_lote": 22982.4,
-    "saldo_A": 25401.6,
+    "saldo_A": 24796.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "8963",
     "produto": "- PISO VITORIA BR HD 34X60",
     "dimensions": "34x60",
-    "maior_lote": 3931.2,
-    "saldo_A": 3931.2,
-    "saldo_B": 0.0
+    "maior_lote": 13154.4,
+    "saldo_A": 24040.8,
+    "saldo_B": 907.2
   },
   {
     "codigo": "8995",
@@ -1624,6 +1616,38 @@
     "saldo_B": 0.0
   },
   {
+    "codigo": "60508",
+    "produto": "- PISO ARCH CLEAR RT POLIDO 43X88",
+    "dimensions": "43x88",
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
+    "saldo_B": 490.32
+  },
+  {
+    "codigo": "60502",
+    "produto": "- PISO BRANCO RT POLIDO 43X88",
+    "dimensions": "43x88",
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
+    "saldo_B": 245.16
+  },
+  {
+    "codigo": "60505",
+    "produto": "- PISO PAMPLONA BG RT POLIDO 43X88",
+    "dimensions": "43x88",
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
+    "saldo_B": 245.16
+  },
+  {
+    "codigo": "60504",
+    "produto": "- PISO PAMPLONA CZ RT POLIDO 43X88",
+    "dimensions": "43x88",
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
+    "saldo_B": 408.6
+  },
+  {
     "codigo": "5999",
     "produto": "- AMOSTRAS MARCELAGRES 45",
     "dimensions": null,
@@ -1635,8 +1659,8 @@
     "codigo": "9028",
     "produto": "- PISO ABDULHA HD 45",
     "dimensions": null,
-    "maior_lote": 8704.0,
-    "saldo_A": 9088.0,
+    "maior_lote": 6656.0,
+    "saldo_A": 7040.0,
     "saldo_B": 256.0
   },
   {
@@ -1651,8 +1675,8 @@
     "codigo": "1680",
     "produto": "- PISO ADERE BG HD 45",
     "dimensions": null,
-    "maior_lote": 13568.0,
-    "saldo_A": 13568.0,
+    "maior_lote": 12928.0,
+    "saldo_A": 12928.0,
     "saldo_B": 0.0
   },
   {
@@ -1660,7 +1684,7 @@
     "produto": "- PISO ADERE CZ HD 45",
     "dimensions": null,
     "maior_lote": 12288.0,
-    "saldo_A": 25088.0,
+    "saldo_A": 24704.0,
     "saldo_B": 0.0
   },
   {
@@ -1668,7 +1692,7 @@
     "produto": "- PISO ALABAMA HD 45",
     "dimensions": null,
     "maior_lote": 13568.0,
-    "saldo_A": 13952.0,
+    "saldo_A": 13568.0,
     "saldo_B": 0.0
   },
   {
@@ -1708,15 +1732,15 @@
     "produto": "- PISO ALLURE PT HD 45",
     "dimensions": null,
     "maior_lote": 7936.0,
-    "saldo_A": 9088.0,
+    "saldo_A": 8960.0,
     "saldo_B": 640.0
   },
   {
     "codigo": "1201",
     "produto": "- PISO AMENDOA 45",
     "dimensions": null,
-    "maior_lote": 768.0,
-    "saldo_A": 768.0,
+    "maior_lote": 640.0,
+    "saldo_A": 640.0,
     "saldo_B": 0.0
   },
   {
@@ -1739,8 +1763,8 @@
     "codigo": "1205",
     "produto": "- PISO ARENA 45",
     "dimensions": null,
-    "maior_lote": 256.0,
-    "saldo_A": 256.0,
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
     "saldo_B": 128.0
   },
   {
@@ -1748,7 +1772,7 @@
     "produto": "- PISO ARGUS HD 45",
     "dimensions": null,
     "maior_lote": 18432.0,
-    "saldo_A": 23936.0,
+    "saldo_A": 23424.0,
     "saldo_B": 128.0
   },
   {
@@ -1772,15 +1796,15 @@
     "produto": "- PISO ASTRA CZ 45",
     "dimensions": null,
     "maior_lote": 40448.0,
-    "saldo_A": 54656.0,
+    "saldo_A": 52224.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "3536",
     "produto": "- PISO AURORA BP HD 45",
     "dimensions": null,
-    "maior_lote": 7040.0,
-    "saldo_A": 7040.0,
+    "maior_lote": 6784.0,
+    "saldo_A": 6784.0,
     "saldo_B": 256.0
   },
   {
@@ -1819,8 +1843,8 @@
     "codigo": "1200",
     "produto": "- PISO BARILOCHE 45",
     "dimensions": null,
-    "maior_lote": 14592.0,
-    "saldo_A": 14720.0,
+    "maior_lote": 14336.0,
+    "saldo_A": 14464.0,
     "saldo_B": 0.0
   },
   {
@@ -1828,7 +1852,7 @@
     "produto": "- PISO BASALTO 45",
     "dimensions": null,
     "maior_lote": 17152.0,
-    "saldo_A": 18048.0,
+    "saldo_A": 17920.0,
     "saldo_B": 0.0
   },
   {
@@ -1876,31 +1900,31 @@
     "produto": "- PISO BRANCO 45",
     "dimensions": null,
     "maior_lote": 51456.0,
-    "saldo_A": 53504.0,
+    "saldo_A": 53248.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "2079",
     "produto": "- PISO BRANCO ACETINADO 45X45",
     "dimensions": "45x45",
-    "maior_lote": 8960.0,
-    "saldo_A": 8960.0,
+    "maior_lote": 8832.0,
+    "saldo_A": 8832.0,
     "saldo_B": 384.0
   },
   {
     "codigo": "3212",
     "produto": "- PISO BRISA BEGE 45",
     "dimensions": null,
-    "maior_lote": 2048.0,
-    "saldo_A": 2048.0,
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
     "saldo_B": 128.0
   },
   {
     "codigo": "3213",
     "produto": "- PISO BRISA CINZA 45",
     "dimensions": null,
-    "maior_lote": 5504.0,
-    "saldo_A": 6400.0,
+    "maior_lote": 3456.0,
+    "saldo_A": 4352.0,
     "saldo_B": 0.0
   },
   {
@@ -1940,7 +1964,7 @@
     "produto": "- PISO CENTAURO BG HD 45",
     "dimensions": null,
     "maior_lote": 8960.0,
-    "saldo_A": 9728.0,
+    "saldo_A": 9600.0,
     "saldo_B": 0.0
   },
   {
@@ -1956,7 +1980,7 @@
     "produto": "- PISO CENTAURO MR HD 45",
     "dimensions": null,
     "maior_lote": 11392.0,
-    "saldo_A": 17920.0,
+    "saldo_A": 17792.0,
     "saldo_B": 0.0
   },
   {
@@ -1971,8 +1995,8 @@
     "codigo": "2061",
     "produto": "- PISO COPACABANA DUELA HD 45",
     "dimensions": null,
-    "maior_lote": 6272.0,
-    "saldo_A": 8576.0,
+    "maior_lote": 6016.0,
+    "saldo_A": 8320.0,
     "saldo_B": 256.0
   },
   {
@@ -1996,7 +2020,7 @@
     "produto": "- PISO CRISTAL MARROM 45",
     "dimensions": null,
     "maior_lote": 9472.0,
-    "saldo_A": 10880.0,
+    "saldo_A": 10496.0,
     "saldo_B": 1408.0
   },
   {
@@ -2012,7 +2036,7 @@
     "produto": "- PISO DALI BEGE 45",
     "dimensions": null,
     "maior_lote": 20480.0,
-    "saldo_A": 37632.0,
+    "saldo_A": 37376.0,
     "saldo_B": 0.0
   },
   {
@@ -2035,8 +2059,8 @@
     "codigo": "9029",
     "produto": "- PISO DUBAI BEGE HD 45",
     "dimensions": null,
-    "maior_lote": 1664.0,
-    "saldo_A": 2560.0,
+    "maior_lote": 1536.0,
+    "saldo_A": 2432.0,
     "saldo_B": 128.0
   },
   {
@@ -2076,7 +2100,7 @@
     "produto": "- PISO ETNA CZ HD 45",
     "dimensions": null,
     "maior_lote": 19328.0,
-    "saldo_A": 19584.0,
+    "saldo_A": 19328.0,
     "saldo_B": 0.0
   },
   {
@@ -2107,8 +2131,8 @@
     "codigo": "2131",
     "produto": "- PISO FLORENCIA VERDE HD 45",
     "dimensions": null,
-    "maior_lote": 4608.0,
-    "saldo_A": 4864.0,
+    "maior_lote": 4224.0,
+    "saldo_A": 4480.0,
     "saldo_B": 128.0
   },
   {
@@ -2131,8 +2155,8 @@
     "codigo": "1402",
     "produto": "- PISO GARDEN 45",
     "dimensions": null,
-    "maior_lote": 6016.0,
-    "saldo_A": 6016.0,
+    "maior_lote": 5504.0,
+    "saldo_A": 5504.0,
     "saldo_B": 128.0
   },
   {
@@ -2147,8 +2171,8 @@
     "codigo": "8710",
     "produto": "- PISO GLACIAL BR 45",
     "dimensions": null,
-    "maior_lote": 1152.0,
-    "saldo_A": 1152.0,
+    "maior_lote": 896.0,
+    "saldo_A": 896.0,
     "saldo_B": 0.0
   },
   {
@@ -2163,8 +2187,8 @@
     "codigo": "3566",
     "produto": "- PISO GRANADA HD 45",
     "dimensions": null,
-    "maior_lote": 2176.0,
-    "saldo_A": 2176.0,
+    "maior_lote": 1920.0,
+    "saldo_A": 1920.0,
     "saldo_B": 0.0
   },
   {
@@ -2220,7 +2244,7 @@
     "produto": "- PISO JACARANDA M 45",
     "dimensions": null,
     "maior_lote": 7936.0,
-    "saldo_A": 8192.0,
+    "saldo_A": 12928.0,
     "saldo_B": 896.0
   },
   {
@@ -2259,8 +2283,8 @@
     "codigo": "5519",
     "produto": "- PISO JAVA BEGE 45",
     "dimensions": null,
-    "maior_lote": 1024.0,
-    "saldo_A": 1024.0,
+    "maior_lote": 1152.0,
+    "saldo_A": 1152.0,
     "saldo_B": 128.0
   },
   {
@@ -2292,7 +2316,7 @@
     "produto": "- PISO LAGO BEGE 45",
     "dimensions": null,
     "maior_lote": 5120.0,
-    "saldo_A": 9216.0,
+    "saldo_A": 8704.0,
     "saldo_B": 0.0
   },
   {
@@ -2331,9 +2355,9 @@
     "codigo": "1367",
     "produto": "- PISO LEBLON 45",
     "dimensions": null,
-    "maior_lote": 30208.0,
-    "saldo_A": 30208.0,
-    "saldo_B": 0.0
+    "maior_lote": 29824.0,
+    "saldo_A": 29824.0,
+    "saldo_B": 384.0
   },
   {
     "codigo": "8877",
@@ -2348,7 +2372,7 @@
     "produto": "- PISO LUZ 45",
     "dimensions": null,
     "maior_lote": 6016.0,
-    "saldo_A": 6144.0,
+    "saldo_A": 6912.0,
     "saldo_B": 0.0
   },
   {
@@ -2356,7 +2380,7 @@
     "produto": "- PISO MACAU BR 45",
     "dimensions": null,
     "maior_lote": 15232.0,
-    "saldo_A": 15744.0,
+    "saldo_A": 15616.0,
     "saldo_B": 128.0
   },
   {
@@ -2372,15 +2396,15 @@
     "produto": "- PISO MACO BP HD 45",
     "dimensions": null,
     "maior_lote": 13952.0,
-    "saldo_A": 15360.0,
+    "saldo_A": 14848.0,
     "saldo_B": 384.0
   },
   {
     "codigo": "1732",
     "produto": "- PISO MACO HD 45",
     "dimensions": null,
-    "maior_lote": 11520.0,
-    "saldo_A": 11520.0,
+    "maior_lote": 11392.0,
+    "saldo_A": 11392.0,
     "saldo_B": 128.0
   },
   {
@@ -2388,7 +2412,7 @@
     "produto": "- PISO MARFIM 45",
     "dimensions": null,
     "maior_lote": 9344.0,
-    "saldo_A": 12288.0,
+    "saldo_A": 11904.0,
     "saldo_B": 128.0
   },
   {
@@ -2403,8 +2427,8 @@
     "codigo": "5524",
     "produto": "- PISO MELODIA CINZA 45",
     "dimensions": null,
-    "maior_lote": 8064.0,
-    "saldo_A": 8064.0,
+    "maior_lote": 7936.0,
+    "saldo_A": 7936.0,
     "saldo_B": 0.0
   },
   {
@@ -2420,7 +2444,7 @@
     "produto": "- PISO MIMAS BR HD 45",
     "dimensions": null,
     "maior_lote": 2944.0,
-    "saldo_A": 4224.0,
+    "saldo_A": 3968.0,
     "saldo_B": 0.0
   },
   {
@@ -2451,8 +2475,8 @@
     "codigo": "3239",
     "produto": "- PISO MIRACEMA 45",
     "dimensions": null,
-    "maior_lote": 31104.0,
-    "saldo_A": 31360.0,
+    "maior_lote": 30720.0,
+    "saldo_A": 30720.0,
     "saldo_B": 0.0
   },
   {
@@ -2516,7 +2540,7 @@
     "produto": "- PISO MONTANHES 45",
     "dimensions": null,
     "maior_lote": 25088.0,
-    "saldo_A": 25472.0,
+    "saldo_A": 25344.0,
     "saldo_B": 0.0
   },
   {
@@ -2540,7 +2564,7 @@
     "produto": "- PISO NEVE 45",
     "dimensions": null,
     "maior_lote": 9472.0,
-    "saldo_A": 21248.0,
+    "saldo_A": 21120.0,
     "saldo_B": 768.0
   },
   {
@@ -2588,15 +2612,15 @@
     "produto": "- PISO OREGON 45",
     "dimensions": null,
     "maior_lote": 15488.0,
-    "saldo_A": 17024.0,
+    "saldo_A": 16384.0,
     "saldo_B": 512.0
   },
   {
     "codigo": "3434",
     "produto": "- PISO ORIGEN CL HD 45",
     "dimensions": null,
-    "maior_lote": 8320.0,
-    "saldo_A": 8320.0,
+    "maior_lote": 6272.0,
+    "saldo_A": 6272.0,
     "saldo_B": 0.0
   },
   {
@@ -2667,8 +2691,8 @@
     "codigo": "5892",
     "produto": "- PISO PIZARRA HD 45",
     "dimensions": null,
-    "maior_lote": 6144.0,
-    "saldo_A": 6144.0,
+    "maior_lote": 6656.0,
+    "saldo_A": 6656.0,
     "saldo_B": 128.0
   },
   {
@@ -2684,7 +2708,7 @@
     "produto": "- PISO POMES 45",
     "dimensions": null,
     "maior_lote": 40960.0,
-    "saldo_A": 48640.0,
+    "saldo_A": 46848.0,
     "saldo_B": 0.0
   },
   {
@@ -2715,16 +2739,16 @@
     "codigo": "5537",
     "produto": "- PISO RIVIERA BEGE 45",
     "dimensions": null,
-    "maior_lote": 1664.0,
-    "saldo_A": 1664.0,
+    "maior_lote": 1408.0,
+    "saldo_A": 1408.0,
     "saldo_B": 128.0
   },
   {
     "codigo": "5538",
     "produto": "- PISO RIVIERA CINZA 45",
     "dimensions": null,
-    "maior_lote": 5632.0,
-    "saldo_A": 5632.0,
+    "maior_lote": 5376.0,
+    "saldo_A": 5376.0,
     "saldo_B": 0.0
   },
   {
@@ -2732,7 +2756,7 @@
     "produto": "- PISO ROCHA HD 45",
     "dimensions": null,
     "maior_lote": 29568.0,
-    "saldo_A": 41856.0,
+    "saldo_A": 41728.0,
     "saldo_B": 0.0
   },
   {
@@ -2771,24 +2795,24 @@
     "codigo": "8855",
     "produto": "- PISO SAN LORENZO BG HD 45",
     "dimensions": null,
-    "maior_lote": 26496.0,
-    "saldo_A": 32128.0,
-    "saldo_B": 0.0
+    "maior_lote": 26240.0,
+    "saldo_A": 31616.0,
+    "saldo_B": 128.0
   },
   {
     "codigo": "8854",
     "produto": "- PISO SAN LORENZO CZ HD 45",
     "dimensions": null,
     "maior_lote": 37504.0,
-    "saldo_A": 43520.0,
+    "saldo_A": 43264.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1337",
     "produto": "- PISO SAO TOME 45",
     "dimensions": null,
-    "maior_lote": 4608.0,
-    "saldo_A": 4608.0,
+    "maior_lote": 4480.0,
+    "saldo_A": 4480.0,
     "saldo_B": 0.0
   },
   {
@@ -2804,7 +2828,7 @@
     "produto": "- PISO SAUDI MADERA BLUE HD 45",
     "dimensions": null,
     "maior_lote": 1024.0,
-    "saldo_A": 1920.0,
+    "saldo_A": 1664.0,
     "saldo_B": 896.0
   },
   {
@@ -2827,17 +2851,9 @@
     "codigo": "3491",
     "produto": "- PISO SEQUOIA 45",
     "dimensions": null,
-    "maior_lote": 9472.0,
-    "saldo_A": 9472.0,
+    "maior_lote": 7424.0,
+    "saldo_A": 7424.0,
     "saldo_B": 256.0
-  },
-  {
-    "codigo": "2009",
-    "produto": "- PISO SEVILHA BG 45",
-    "dimensions": null,
-    "maior_lote": 0.0,
-    "saldo_A": 0.0,
-    "saldo_B": 128.0
   },
   {
     "codigo": "2010",
@@ -2867,8 +2883,8 @@
     "codigo": "1333",
     "produto": "- PISO SIZAL BEGE 45",
     "dimensions": null,
-    "maior_lote": 4480.0,
-    "saldo_A": 4480.0,
+    "maior_lote": 2432.0,
+    "saldo_A": 2432.0,
     "saldo_B": 128.0
   },
   {
@@ -2915,8 +2931,8 @@
     "codigo": "1325",
     "produto": "- PISO TERRAGUA 45",
     "dimensions": null,
-    "maior_lote": 1024.0,
-    "saldo_A": 1024.0,
+    "maior_lote": 896.0,
+    "saldo_A": 896.0,
     "saldo_B": 256.0
   },
   {
@@ -2931,8 +2947,8 @@
     "codigo": "5738",
     "produto": "- PISO TRAFEGO 45",
     "dimensions": null,
-    "maior_lote": 8704.0,
-    "saldo_A": 8704.0,
+    "maior_lote": 8576.0,
+    "saldo_A": 8576.0,
     "saldo_B": 128.0
   },
   {
@@ -2947,32 +2963,32 @@
     "codigo": "5554",
     "produto": "- PISO TRAVERTINO CINZA 45",
     "dimensions": null,
-    "maior_lote": 6528.0,
-    "saldo_A": 6528.0,
+    "maior_lote": 6016.0,
+    "saldo_A": 6016.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1323",
     "produto": "- PISO TREVISO 45",
     "dimensions": null,
-    "maior_lote": 5504.0,
-    "saldo_A": 5504.0,
+    "maior_lote": 5120.0,
+    "saldo_A": 5120.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1880",
     "produto": "- PISO TRIPOLI HD 45",
     "dimensions": null,
-    "maior_lote": 1792.0,
-    "saldo_A": 1792.0,
+    "maior_lote": 1536.0,
+    "saldo_A": 1536.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1321",
     "produto": "- PISO TROIA 45",
     "dimensions": null,
-    "maior_lote": 26496.0,
-    "saldo_A": 26496.0,
+    "maior_lote": 26240.0,
+    "saldo_A": 26240.0,
     "saldo_B": 0.0
   },
   {
@@ -2987,8 +3003,8 @@
     "codigo": "5895",
     "produto": "- PISO UNIQUE BG HD 45",
     "dimensions": null,
-    "maior_lote": 13824.0,
-    "saldo_A": 14080.0,
+    "maior_lote": 13440.0,
+    "saldo_A": 13568.0,
     "saldo_B": 0.0
   },
   {
@@ -2996,15 +3012,15 @@
     "produto": "- PISO UNIQUE HD 45",
     "dimensions": null,
     "maior_lote": 20096.0,
-    "saldo_A": 29184.0,
+    "saldo_A": 28800.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1320",
     "produto": "- PISO UNIVERSO 45",
     "dimensions": null,
-    "maior_lote": 2816.0,
-    "saldo_A": 2944.0,
+    "maior_lote": 2432.0,
+    "saldo_A": 2560.0,
     "saldo_B": 0.0
   },
   {
@@ -3027,8 +3043,8 @@
     "codigo": "1635",
     "produto": "- PISO VALLE MR HD 45",
     "dimensions": null,
-    "maior_lote": 1920.0,
-    "saldo_A": 1920.0,
+    "maior_lote": 1792.0,
+    "saldo_A": 1792.0,
     "saldo_B": 0.0
   },
   {
@@ -3115,8 +3131,8 @@
     "codigo": "1687",
     "produto": "- PISO ADERENTE BG HD 50",
     "dimensions": null,
-    "maior_lote": 3480.0,
-    "saldo_A": 3480.0,
+    "maior_lote": 3000.0,
+    "saldo_A": 3000.0,
     "saldo_B": 0.0
   },
   {
@@ -3124,7 +3140,7 @@
     "produto": "- PISO AGATA BG HD 50",
     "dimensions": null,
     "maior_lote": 47040.0,
-    "saldo_A": 59280.0,
+    "saldo_A": 58920.0,
     "saldo_B": 0.0
   },
   {
@@ -3139,16 +3155,16 @@
     "codigo": "3500",
     "produto": "- PISO AMAZONAS BG HD 50",
     "dimensions": null,
-    "maior_lote": 14400.0,
-    "saldo_A": 23520.0,
-    "saldo_B": 45.0
+    "maior_lote": 15960.0,
+    "saldo_A": 25320.0,
+    "saldo_B": 120.0
   },
   {
     "codigo": "3499",
     "produto": "- PISO AMAZONAS MR HD 50",
     "dimensions": null,
     "maior_lote": 5520.0,
-    "saldo_A": 10680.0,
+    "saldo_A": 10560.0,
     "saldo_B": 120.0
   },
   {
@@ -3156,7 +3172,7 @@
     "produto": "- PISO ANDARAI CINZA 50",
     "dimensions": null,
     "maior_lote": 36120.0,
-    "saldo_A": 37560.0,
+    "saldo_A": 37200.0,
     "saldo_B": 0.0
   },
   {
@@ -3187,8 +3203,8 @@
     "codigo": "3645",
     "produto": "- PISO ANGELIM HD 50",
     "dimensions": null,
-    "maior_lote": 6600.0,
-    "saldo_A": 6600.0,
+    "maior_lote": 6240.0,
+    "saldo_A": 6240.0,
     "saldo_B": 0.0
   },
   {
@@ -3219,16 +3235,16 @@
     "codigo": "1493",
     "produto": "- PISO BEGE 50",
     "dimensions": null,
-    "maior_lote": 17520.0,
-    "saldo_A": 17520.0,
+    "maior_lote": 17280.0,
+    "saldo_A": 17280.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1832",
     "produto": "- PISO BILBAO BG HD 50",
     "dimensions": null,
-    "maior_lote": 17520.0,
-    "saldo_A": 26640.0,
+    "maior_lote": 17160.0,
+    "saldo_A": 26400.0,
     "saldo_B": 0.0
   },
   {
@@ -3244,31 +3260,31 @@
     "produto": "- PISO BRANCO 50",
     "dimensions": null,
     "maior_lote": 55680.0,
-    "saldo_A": 66480.0,
-    "saldo_B": 2400.0
+    "saldo_A": 61080.0,
+    "saldo_B": 1200.0
   },
   {
     "codigo": "5858",
     "produto": "- PISO CALÇADA HD 50",
     "dimensions": null,
-    "maior_lote": 12600.0,
-    "saldo_A": 13800.0,
+    "maior_lote": 12240.0,
+    "saldo_A": 12240.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "8974",
     "produto": "- PISO CALENDULA HD 50",
     "dimensions": null,
-    "maior_lote": 8040.0,
-    "saldo_A": 8040.0,
+    "maior_lote": 7920.0,
+    "saldo_A": 7920.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "2027",
     "produto": "- PISO CASTANO HD 50",
     "dimensions": null,
-    "maior_lote": 10680.0,
-    "saldo_A": 10680.0,
+    "maior_lote": 10200.0,
+    "saldo_A": 10200.0,
     "saldo_B": 0.0
   },
   {
@@ -3291,24 +3307,24 @@
     "codigo": "1620",
     "produto": "- PISO COLINAS HD 50",
     "dimensions": null,
-    "maior_lote": 12000.0,
-    "saldo_A": 12000.0,
+    "maior_lote": 11760.0,
+    "saldo_A": 11760.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1447",
     "produto": "- PISO COLISEU HD 50",
     "dimensions": null,
-    "maior_lote": 8280.0,
-    "saldo_A": 8280.0,
+    "maior_lote": 7080.0,
+    "saldo_A": 7080.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1659",
     "produto": "- PISO COLUMBIA BG HD 50",
     "dimensions": null,
-    "maior_lote": 15360.0,
-    "saldo_A": 15360.0,
+    "maior_lote": 15000.0,
+    "saldo_A": 15000.0,
     "saldo_B": 0.0
   },
   {
@@ -3323,16 +3339,16 @@
     "codigo": "1928",
     "produto": "- PISO CONQUEST MR HD 50",
     "dimensions": null,
-    "maior_lote": 4560.0,
-    "saldo_A": 4560.0,
+    "maior_lote": 3960.0,
+    "saldo_A": 3960.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1491",
     "produto": "- PISO COPACABANA 50",
     "dimensions": null,
-    "maior_lote": 600.0,
-    "saldo_A": 600.0,
+    "maior_lote": 360.0,
+    "saldo_A": 360.0,
     "saldo_B": 0.0
   },
   {
@@ -3347,8 +3363,8 @@
     "codigo": "5945",
     "produto": "- PISO DAKOTA BG 50",
     "dimensions": null,
-    "maior_lote": 9960.0,
-    "saldo_A": 9960.0,
+    "maior_lote": 9840.0,
+    "saldo_A": 9840.0,
     "saldo_B": 0.0
   },
   {
@@ -3371,16 +3387,16 @@
     "codigo": "6017",
     "produto": "- PISO DISTRITO CZ HD 50",
     "dimensions": null,
-    "maior_lote": 3720.0,
-    "saldo_A": 3720.0,
+    "maior_lote": 3600.0,
+    "saldo_A": 3600.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "5907",
     "produto": "- PISO DUCALE HD 50",
     "dimensions": null,
-    "maior_lote": 11400.0,
-    "saldo_A": 11400.0,
+    "maior_lote": 12360.0,
+    "saldo_A": 12360.0,
     "saldo_B": 0.0
   },
   {
@@ -3404,15 +3420,15 @@
     "produto": "- PISO ENDURO BEGE 50",
     "dimensions": null,
     "maior_lote": 48240.0,
-    "saldo_A": 48960.0,
+    "saldo_A": 48720.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1456",
     "produto": "- PISO ENDURO CINZA 50",
     "dimensions": null,
-    "maior_lote": 22320.0,
-    "saldo_A": 22320.0,
+    "maior_lote": 21240.0,
+    "saldo_A": 21240.0,
     "saldo_B": 0.0
   },
   {
@@ -3427,8 +3443,8 @@
     "codigo": "1869",
     "produto": "- PISO FILADELFIA HD 50",
     "dimensions": null,
-    "maior_lote": 10320.0,
-    "saldo_A": 10320.0,
+    "maior_lote": 10080.0,
+    "saldo_A": 10080.0,
     "saldo_B": 0.0
   },
   {
@@ -3451,8 +3467,8 @@
     "codigo": "3379",
     "produto": "- PISO GANTE BG 50",
     "dimensions": null,
-    "maior_lote": 12360.0,
-    "saldo_A": 12360.0,
+    "maior_lote": 12000.0,
+    "saldo_A": 12000.0,
     "saldo_B": 0.0
   },
   {
@@ -3468,7 +3484,7 @@
     "produto": "- PISO GANTE VD 50",
     "dimensions": null,
     "maior_lote": 14280.0,
-    "saldo_A": 14760.0,
+    "saldo_A": 14400.0,
     "saldo_B": 0.0
   },
   {
@@ -3508,7 +3524,7 @@
     "produto": "- PISO LAMBRI HD 50",
     "dimensions": null,
     "maior_lote": 18120.0,
-    "saldo_A": 30720.0,
+    "saldo_A": 30360.0,
     "saldo_B": 0.0
   },
   {
@@ -3523,16 +3539,8 @@
     "codigo": "5909",
     "produto": "- PISO LORD HD 50",
     "dimensions": null,
-    "maior_lote": 5040.0,
-    "saldo_A": 5040.0,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "3674",
-    "produto": "- PISO LUXOR BG HD 50",
-    "dimensions": null,
-    "maior_lote": 120.0,
-    "saldo_A": 120.0,
+    "maior_lote": 6000.0,
+    "saldo_A": 6000.0,
     "saldo_B": 0.0
   },
   {
@@ -3548,15 +3556,15 @@
     "produto": "- PISO LUXOR HD 50",
     "dimensions": null,
     "maior_lote": 10320.0,
-    "saldo_A": 23520.0,
+    "saldo_A": 23280.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1825",
     "produto": "- PISO MADEIRADO HD 50",
     "dimensions": null,
-    "maior_lote": 4080.0,
-    "saldo_A": 4080.0,
+    "maior_lote": 3960.0,
+    "saldo_A": 3960.0,
     "saldo_B": 0.0
   },
   {
@@ -3564,7 +3572,7 @@
     "produto": "- PISO MADEIRO HD 50",
     "dimensions": null,
     "maior_lote": 39240.0,
-    "saldo_A": 39600.0,
+    "saldo_A": 39240.0,
     "saldo_B": 0.0
   },
   {
@@ -3596,7 +3604,7 @@
     "produto": "- PISO MARMOL PERLATO BG HD 50",
     "dimensions": null,
     "maior_lote": 1680.0,
-    "saldo_A": 2400.0,
+    "saldo_A": 2040.0,
     "saldo_B": 0.0
   },
   {
@@ -3612,7 +3620,7 @@
     "produto": "- PISO MATTONE HD 50",
     "dimensions": null,
     "maior_lote": 14040.0,
-    "saldo_A": 16560.0,
+    "saldo_A": 16440.0,
     "saldo_B": 0.0
   },
   {
@@ -3620,7 +3628,7 @@
     "produto": "- PISO MERCURY BG HD 50",
     "dimensions": null,
     "maior_lote": 21480.0,
-    "saldo_A": 24120.0,
+    "saldo_A": 24000.0,
     "saldo_B": 0.0
   },
   {
@@ -3656,43 +3664,43 @@
     "saldo_B": 0.0
   },
   {
+    "codigo": "2113",
+    "produto": "- PISO MOZART GRAY EXT HD 50X50",
+    "dimensions": "50x50",
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
+    "saldo_B": 120.0
+  },
+  {
     "codigo": "2111",
     "produto": "- PISO MOZART GRAY HD 50X50",
     "dimensions": "50x50",
     "maior_lote": 3720.0,
-    "saldo_A": 6120.0,
-    "saldo_B": 0.0
+    "saldo_A": 5520.0,
+    "saldo_B": 120.0
   },
   {
     "codigo": "5815",
     "produto": "- PISO MURANO HD 50",
     "dimensions": null,
-    "maior_lote": 51840.0,
-    "saldo_A": 51840.0,
+    "maior_lote": 51000.0,
+    "saldo_A": 51000.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1739",
     "produto": "- PISO NATIVO HD 50",
     "dimensions": null,
-    "maior_lote": 14640.0,
-    "saldo_A": 14640.0,
+    "maior_lote": 14400.0,
+    "saldo_A": 14400.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1591",
     "produto": "- PISO NATURALE BG HD 50",
     "dimensions": null,
-    "maior_lote": 47160.0,
-    "saldo_A": 47160.0,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "1621",
-    "produto": "- PISO NATURALE MR HD 50",
-    "dimensions": null,
-    "maior_lote": 240.0,
-    "saldo_A": 240.0,
+    "maior_lote": 45360.0,
+    "saldo_A": 45360.0,
     "saldo_B": 0.0
   },
   {
@@ -3716,7 +3724,7 @@
     "produto": "- PISO PARQUET CL 50",
     "dimensions": null,
     "maior_lote": 8040.0,
-    "saldo_A": 8880.0,
+    "saldo_A": 8760.0,
     "saldo_B": 0.0
   },
   {
@@ -3739,17 +3747,17 @@
     "codigo": "1715",
     "produto": "- PISO PINHO CL HD 50",
     "dimensions": null,
-    "maior_lote": 11280.0,
-    "saldo_A": 11280.0,
+    "maior_lote": 11160.0,
+    "saldo_A": 11160.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1716",
     "produto": "- PISO PINHO MR HD 50",
     "dimensions": null,
-    "maior_lote": 16200.0,
-    "saldo_A": 21360.0,
-    "saldo_B": 1085.0
+    "maior_lote": 16680.0,
+    "saldo_A": 18360.0,
+    "saldo_B": 1080.0
   },
   {
     "codigo": "1699",
@@ -3771,8 +3779,8 @@
     "codigo": "1529",
     "produto": "- PISO PORCELLANAT BG 50",
     "dimensions": null,
-    "maior_lote": 840.0,
-    "saldo_A": 840.0,
+    "maior_lote": 360.0,
+    "saldo_A": 360.0,
     "saldo_B": 0.0
   },
   {
@@ -3787,16 +3795,16 @@
     "codigo": "1530",
     "produto": "- PISO PORCELLANAT CZ 50",
     "dimensions": null,
-    "maior_lote": 7560.0,
-    "saldo_A": 7560.0,
+    "maior_lote": 7440.0,
+    "saldo_A": 7440.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1907",
     "produto": "- PISO RAVEL CL HD 50",
     "dimensions": null,
-    "maior_lote": 9120.0,
-    "saldo_A": 9120.0,
+    "maior_lote": 9000.0,
+    "saldo_A": 9000.0,
     "saldo_B": 0.0
   },
   {
@@ -3805,14 +3813,6 @@
     "dimensions": null,
     "maior_lote": 7800.0,
     "saldo_A": 7800.0,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "3282",
-    "produto": "- PISO ROYALE BR 50",
-    "dimensions": null,
-    "maior_lote": 120.0,
-    "saldo_A": 120.0,
     "saldo_B": 0.0
   },
   {
@@ -3843,24 +3843,24 @@
     "codigo": "1837",
     "produto": "- PISO SELVA HD 50",
     "dimensions": null,
-    "maior_lote": 18960.0,
-    "saldo_A": 18960.0,
+    "maior_lote": 18840.0,
+    "saldo_A": 18840.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "3423",
     "produto": "- PISO SEQUOIA 50",
     "dimensions": null,
-    "maior_lote": 18240.0,
-    "saldo_A": 18240.0,
+    "maior_lote": 18000.0,
+    "saldo_A": 18000.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "1449",
     "produto": "- PISO SIENA HD 50",
     "dimensions": null,
-    "maior_lote": 6960.0,
-    "saldo_A": 6960.0,
+    "maior_lote": 6720.0,
+    "saldo_A": 6720.0,
     "saldo_B": 0.0
   },
   {
@@ -3875,16 +3875,16 @@
     "codigo": "8530",
     "produto": "- PISO SILICIO MR HD 50",
     "dimensions": null,
-    "maior_lote": 10320.0,
-    "saldo_A": 10320.0,
+    "maior_lote": 10080.0,
+    "saldo_A": 10080.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "2025",
     "produto": "- PISO SOLID HD 50",
     "dimensions": null,
-    "maior_lote": 14280.0,
-    "saldo_A": 19800.0,
+    "maior_lote": 14040.0,
+    "saldo_A": 18360.0,
     "saldo_B": 0.0
   },
   {
@@ -3892,7 +3892,7 @@
     "produto": "- PISO SPARTA BG HD 50",
     "dimensions": null,
     "maior_lote": 16320.0,
-    "saldo_A": 22560.0,
+    "saldo_A": 22320.0,
     "saldo_B": 0.0
   },
   {
@@ -3939,16 +3939,16 @@
     "codigo": "1741",
     "produto": "- PISO TABOEIRO HD 50",
     "dimensions": null,
-    "maior_lote": 10800.0,
-    "saldo_A": 10800.0,
+    "maior_lote": 8760.0,
+    "saldo_A": 8760.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "2028",
     "produto": "- PISO TEXAS HD 50",
     "dimensions": null,
-    "maior_lote": 1560.0,
-    "saldo_A": 1560.0,
+    "maior_lote": 1320.0,
+    "saldo_A": 1320.0,
     "saldo_B": 0.0
   },
   {
@@ -3963,16 +3963,16 @@
     "codigo": "5739",
     "produto": "- PISO TRAFEGO 50",
     "dimensions": null,
-    "maior_lote": 120.0,
-    "saldo_A": 120.0,
-    "saldo_B": 0.0
+    "maior_lote": 19080.0,
+    "saldo_A": 25320.0,
+    "saldo_B": 240.0
   },
   {
     "codigo": "8553",
     "produto": "- PISO VALENCIA BG HD 50",
     "dimensions": null,
-    "maior_lote": 10680.0,
-    "saldo_A": 10680.0,
+    "maior_lote": 10560.0,
+    "saldo_A": 10560.0,
     "saldo_B": 0.0
   },
   {
@@ -4000,27 +4000,19 @@
     "saldo_B": 0.0
   },
   {
-    "codigo": "50168",
-    "produto": "- PISO AGATA GRIS RT POLIDO 60X120",
-    "dimensions": "60x120",
-    "maior_lote": 64.8,
-    "saldo_A": 64.8,
-    "saldo_B": 0.0
-  },
-  {
     "codigo": "50162",
     "produto": "- PISO APULIA RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 64.8,
-    "saldo_A": 64.8,
-    "saldo_B": 0.0
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
+    "saldo_B": 64.8
   },
   {
     "codigo": "50028",
     "produto": "- PISO AVELA MATE RT 60X120",
     "dimensions": "60x120",
-    "maior_lote": 0.0,
-    "saldo_A": 0.0,
+    "maior_lote": 64.8,
+    "saldo_A": 64.8,
     "saldo_B": 64.8
   },
   {
@@ -4028,15 +4020,15 @@
     "produto": "- PISO BOSSA CLARO MATE RT 60X120",
     "dimensions": "60x120",
     "maior_lote": 1231.2,
-    "saldo_A": 1360.8,
+    "saldo_A": 1231.2,
     "saldo_B": 0.0
   },
   {
     "codigo": "50066",
     "produto": "- PISO BOSSA MATE ESC RT 60X120",
     "dimensions": "60x120",
-    "maior_lote": 972.0,
-    "saldo_A": 1555.2,
+    "maior_lote": 388.8,
+    "saldo_A": 388.8,
     "saldo_B": 0.0
   },
   {
@@ -4051,8 +4043,8 @@
     "codigo": "50156",
     "produto": "- PISO BRANCO RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 20217.6,
-    "saldo_A": 20217.6,
+    "maior_lote": 17301.6,
+    "saldo_A": 17301.6,
     "saldo_B": 0.0
   },
   {
@@ -4067,16 +4059,8 @@
     "codigo": "50178",
     "produto": "- PISO CALACATA BEGE MATE RT 60X120",
     "dimensions": "60x120",
-    "maior_lote": 1296.0,
-    "saldo_A": 1296.0,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "50181",
-    "produto": "- PISO CONCRETO BG MATE RT 60X120",
-    "dimensions": "60x120",
-    "maior_lote": 64.8,
-    "saldo_A": 64.8,
+    "maior_lote": 972.0,
+    "saldo_A": 972.0,
     "saldo_B": 0.0
   },
   {
@@ -4084,7 +4068,7 @@
     "produto": "- PISO CONCRETO CL MATE RT 60X120",
     "dimensions": "60x120",
     "maior_lote": 583.2,
-    "saldo_A": 907.2,
+    "saldo_A": 777.6,
     "saldo_B": 259.2
   },
   {
@@ -4099,24 +4083,24 @@
     "codigo": "50412",
     "produto": "- PISO GRAN ANDINO CZ MATE RT 60X120",
     "dimensions": "60x120",
-    "maior_lote": 3693.6,
-    "saldo_A": 3693.6,
+    "maior_lote": 3628.8,
+    "saldo_A": 3628.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "60436",
     "produto": "- PISO GRAN APULIA BG RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 1879.2,
-    "saldo_A": 1879.2,
+    "maior_lote": 1814.4,
+    "saldo_A": 1814.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "60472",
     "produto": "- PISO GRAN ARABESCO BG RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 2527.2,
-    "saldo_A": 2527.2,
+    "maior_lote": 2332.8,
+    "saldo_A": 2332.8,
     "saldo_B": 0.0
   },
   {
@@ -4131,8 +4115,8 @@
     "codigo": "60470",
     "produto": "- PISO GRAN ARACRUZ BLACK RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 2527.2,
-    "saldo_A": 2527.2,
+    "maior_lote": 2008.8,
+    "saldo_A": 2008.8,
     "saldo_B": 0.0
   },
   {
@@ -4147,8 +4131,8 @@
     "codigo": "60191",
     "produto": "- PISO GRAN CAMELIA RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 3175.2,
-    "saldo_A": 3175.2,
+    "maior_lote": 2851.2,
+    "saldo_A": 2851.2,
     "saldo_B": 0.0
   },
   {
@@ -4164,7 +4148,7 @@
     "produto": "- PISO GRAN CARVALHO NATURAL CL RT 60X120",
     "dimensions": "60x120",
     "maior_lote": 13672.8,
-    "saldo_A": 29030.4,
+    "saldo_A": 28576.8,
     "saldo_B": 0.0
   },
   {
@@ -4179,8 +4163,8 @@
     "codigo": "60537",
     "produto": "- PISO GRAN CROMO RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 3693.6,
-    "saldo_A": 3693.6,
+    "maior_lote": 3045.6,
+    "saldo_A": 3045.6,
     "saldo_B": 0.0
   },
   {
@@ -4195,17 +4179,17 @@
     "codigo": "60172",
     "produto": "- PISO GRAN IMPERADOR MR RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 2851.2,
-    "saldo_A": 2851.2,
+    "maior_lote": 2786.4,
+    "saldo_A": 2786.4,
     "saldo_B": 0.0
   },
   {
-    "codigo": "60179",
-    "produto": "- PISO GRAN INTUICAO CZ RT POLIDO 60X120",
+    "codigo": "50157",
+    "produto": "- PISO GRAN IMPERIUM DARK RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 64.8,
-    "saldo_A": 64.8,
-    "saldo_B": 0.0
+    "maior_lote": 5184.0,
+    "saldo_A": 5184.0,
+    "saldo_B": 388.8
   },
   {
     "codigo": "60185",
@@ -4219,17 +4203,17 @@
     "codigo": "50173",
     "produto": "- PISO GRAN LUMINI MATE RT 60X120",
     "dimensions": "60x120",
-    "maior_lote": 4147.2,
-    "saldo_A": 4147.2,
+    "maior_lote": 3888.0,
+    "saldo_A": 3888.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "50154",
     "produto": "- PISO GRAN MARMI DELUX RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 25401.6,
-    "saldo_A": 35445.6,
-    "saldo_B": 1879.2
+    "maior_lote": 35575.2,
+    "saldo_A": 40305.6,
+    "saldo_B": 1296.0
   },
   {
     "codigo": "50376",
@@ -4251,16 +4235,16 @@
     "codigo": "60180",
     "produto": "- PISO GRAN MAXIMUS CZ RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 1360.8,
-    "saldo_A": 1360.8,
+    "maior_lote": 972.0,
+    "saldo_A": 972.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "60171",
     "produto": "- PISO GRAN MORQUINA NERO RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 3175.2,
-    "saldo_A": 3175.2,
+    "maior_lote": 2851.2,
+    "saldo_A": 2851.2,
     "saldo_B": 0.0
   },
   {
@@ -4296,44 +4280,52 @@
     "saldo_B": 0.0
   },
   {
+    "codigo": "60454",
+    "produto": "- PISO GRAN PULPIS CZ RT POLIDO 60X120",
+    "dimensions": "60x120",
+    "maior_lote": 2332.8,
+    "saldo_A": 2786.4,
+    "saldo_B": 648.0
+  },
+  {
     "codigo": "60449",
     "produto": "- PISO GRAN QUARTZO ROSA RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 1101.6,
-    "saldo_A": 1101.6,
+    "maior_lote": 712.8,
+    "saldo_A": 712.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "50153",
     "produto": "- PISO GRAN SIRIUS GRAY RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 1749.6,
-    "saldo_A": 1749.6,
+    "maior_lote": 972.0,
+    "saldo_A": 972.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "60095",
     "produto": "- PISO GRAN SOBERANO BROWN RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 453.6,
-    "saldo_A": 453.6,
+    "maior_lote": 194.4,
+    "saldo_A": 194.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "50176",
     "produto": "- PISO GRAN STATUARIO MATE RT 60X120",
     "dimensions": "60x120",
-    "maior_lote": 9331.2,
-    "saldo_A": 9331.2,
+    "maior_lote": 7970.4,
+    "saldo_A": 7970.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "50152",
     "produto": "- PISO GRAN STATUARIO RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 8359.2,
-    "saldo_A": 8359.2,
-    "saldo_B": 2721.6
+    "maior_lote": 5572.8,
+    "saldo_A": 5572.8,
+    "saldo_B": 1101.6
   },
   {
     "codigo": "60494",
@@ -4347,16 +4339,16 @@
     "codigo": "60491",
     "produto": "- PISO GRAN SUPERIORE GRAY RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 259.2,
-    "saldo_A": 324.0,
+    "maior_lote": 64.8,
+    "saldo_A": 64.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "60490",
     "produto": "- PISO GRAN SUPERIORE SILVER RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 907.2,
-    "saldo_A": 907.2,
+    "maior_lote": 842.4,
+    "saldo_A": 842.4,
     "saldo_B": 0.0
   },
   {
@@ -4379,16 +4371,16 @@
     "codigo": "50414",
     "produto": "- PISO GRAN TRAVERTINO BG MATE RT 60X120",
     "dimensions": "60x120",
-    "maior_lote": 1231.2,
-    "saldo_A": 1231.2,
+    "maior_lote": 1166.4,
+    "saldo_A": 1166.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "60450",
     "produto": "- PISO GRAN VIA LACTEA BLUE RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 259.2,
-    "saldo_A": 259.2,
+    "maior_lote": 64.8,
+    "saldo_A": 64.8,
     "saldo_B": 0.0
   },
   {
@@ -4396,15 +4388,15 @@
     "produto": "- PISO NAVARRO MATE RT 60X120",
     "dimensions": "60x120",
     "maior_lote": 4406.4,
-    "saldo_A": 4989.6,
+    "saldo_A": 4924.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "50170",
     "produto": "- PISO NEVADA RT POLIDO 60X120",
     "dimensions": "60x120",
-    "maior_lote": 583.2,
-    "saldo_A": 583.2,
+    "maior_lote": 518.4,
+    "saldo_A": 518.4,
     "saldo_B": 0.0
   },
   {
@@ -4467,8 +4459,8 @@
     "codigo": "60378",
     "produto": "- PISO BEGE RT POLIDO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 309.6,
-    "saldo_A": 387.0,
+    "maior_lote": 77.4,
+    "saldo_A": 77.4,
     "saldo_B": 696.6
   },
   {
@@ -4476,7 +4468,7 @@
     "produto": "- PISO BELAVITA BG RT POLIDO 60X60",
     "dimensions": "60x60",
     "maior_lote": 5650.2,
-    "saldo_A": 5959.8,
+    "saldo_A": 5805.0,
     "saldo_B": 619.2
   },
   {
@@ -4491,24 +4483,24 @@
     "codigo": "2004",
     "produto": "- PISO BRANCO ACT RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 4953.6,
-    "saldo_A": 6888.6,
+    "maior_lote": 4798.8,
+    "saldo_A": 5263.2,
     "saldo_B": 4334.4
   },
   {
     "codigo": "2003",
     "produto": "- PISO BRANCO RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 17802.0,
-    "saldo_A": 28638.0,
-    "saldo_B": 8204.4
+    "maior_lote": 14473.8,
+    "saldo_A": 25774.2,
+    "saldo_B": 6733.8
   },
   {
     "codigo": "60376",
     "produto": "- PISO BRANCO RT POLIDO 60X60",
     "dimensions": "60x60",
     "maior_lote": 77.4,
-    "saldo_A": 154.8,
+    "saldo_A": 77.4,
     "saldo_B": 774.0
   },
   {
@@ -4523,32 +4515,32 @@
     "codigo": "2129",
     "produto": "- PISO CEMENT CLEAR MATE RT 60x60",
     "dimensions": "60x60",
-    "maior_lote": 20124.0,
-    "saldo_A": 27090.0,
-    "saldo_B": 851.4
+    "maior_lote": 20278.8,
+    "saldo_A": 25542.0,
+    "saldo_B": 0.0
   },
   {
     "codigo": "2094",
     "produto": "- PISO CORONHA MR RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 6811.2,
-    "saldo_A": 6888.6,
+    "maior_lote": 3328.2,
+    "saldo_A": 3328.2,
     "saldo_B": 0.0
   },
   {
     "codigo": "2096",
     "produto": "- PISO DARWIN CZ EXT RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 4953.6,
-    "saldo_A": 4953.6,
+    "maior_lote": 2786.4,
+    "saldo_A": 2786.4,
     "saldo_B": 154.8
   },
   {
     "codigo": "2065",
     "produto": "- PISO FINALLE RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 7894.8,
-    "saldo_A": 7894.8,
+    "maior_lote": 77.4,
+    "saldo_A": 77.4,
     "saldo_B": 0.0
   },
   {
@@ -4568,19 +4560,11 @@
     "saldo_B": 541.8
   },
   {
-    "codigo": "60386",
-    "produto": "- PISO FRANCY RT POLIDO 60X60",
-    "dimensions": "60x60",
-    "maior_lote": 0.0,
-    "saldo_A": 0.0,
-    "saldo_B": 232.2
-  },
-  {
     "codigo": "2075",
     "produto": "- PISO GRAFFIATO BG EXT RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 5108.4,
-    "saldo_A": 6579.0,
+    "maior_lote": 4489.2,
+    "saldo_A": 5805.0,
     "saldo_B": 232.2
   },
   {
@@ -4588,15 +4572,15 @@
     "produto": "- PISO GRAFFIATO BG MATE RETIFICADO 60X60",
     "dimensions": "60x60",
     "maior_lote": 12771.0,
-    "saldo_A": 29721.6,
+    "saldo_A": 29566.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "2067",
     "produto": "- PISO GRAFFIATO CZ EXT RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 8514.0,
-    "saldo_A": 8514.0,
+    "maior_lote": 7043.4,
+    "saldo_A": 7043.4,
     "saldo_B": 0.0
   },
   {
@@ -4604,24 +4588,24 @@
     "produto": "- PISO GRAFFIATO CZ MATE RETIFICADO 60X60",
     "dimensions": "60x60",
     "maior_lote": 4102.2,
-    "saldo_A": 8668.8,
+    "saldo_A": 4489.2,
     "saldo_B": 77.4
   },
   {
     "codigo": "2078",
     "produto": "- PISO HOUSE COLOR BG RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 7043.4,
-    "saldo_A": 7430.4,
+    "maior_lote": 5418.0,
+    "saldo_A": 5495.4,
     "saldo_B": 77.4
   },
   {
     "codigo": "2077",
     "produto": "- PISO HOUSE COLOR CZ RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 18343.8,
-    "saldo_A": 27941.4,
-    "saldo_B": 0.0
+    "maior_lote": 13545.0,
+    "saldo_A": 36765.0,
+    "saldo_B": 928.8
   },
   {
     "codigo": "60381",
@@ -4632,12 +4616,28 @@
     "saldo_B": 0.0
   },
   {
-    "codigo": "2093",
-    "produto": "- PISO LENHO RETIFICADO 60X60",
+    "codigo": "2150",
+    "produto": "- PISO MARBELLA BG MATE RT 60X60",
     "dimensions": "60x60",
-    "maior_lote": 2476.8,
-    "saldo_A": 2476.8,
-    "saldo_B": 0.0
+    "maior_lote": 4334.4,
+    "saldo_A": 4334.4,
+    "saldo_B": 154.8
+  },
+  {
+    "codigo": "2148",
+    "produto": "- PISO MARBELLA CZ MATE RT 60X60",
+    "dimensions": "60x60",
+    "maior_lote": 3405.6,
+    "saldo_A": 3560.4,
+    "saldo_B": 309.6
+  },
+  {
+    "codigo": "2151",
+    "produto": "- PISO MARBELLA ESC MATE RT 60X60",
+    "dimensions": "60x60",
+    "maior_lote": 541.8,
+    "saldo_A": 1083.6,
+    "saldo_B": 309.6
   },
   {
     "codigo": "60379",
@@ -4651,16 +4651,16 @@
     "codigo": "2099",
     "produto": "- PISO PALERMO MR RETIFICADO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 4489.2,
-    "saldo_A": 4489.2,
-    "saldo_B": 1393.2
+    "maior_lote": 774.0,
+    "saldo_A": 774.0,
+    "saldo_B": 1083.6
   },
   {
     "codigo": "60382",
     "produto": "- PISO PRINCESS BG RT POLIDO 60X60",
     "dimensions": "60x60",
-    "maior_lote": 5495.4,
-    "saldo_A": 5495.4,
+    "maior_lote": 5263.2,
+    "saldo_A": 5263.2,
     "saldo_B": 1780.2
   },
   {
@@ -4672,11 +4672,35 @@
     "saldo_B": 3018.6
   },
   {
+    "codigo": "2080",
+    "produto": "- PISO PURE BG BRILHO RETIFICADO 60X60",
+    "dimensions": "60x60",
+    "maior_lote": 13545.0,
+    "saldo_A": 13545.0,
+    "saldo_B": 387.0
+  },
+  {
+    "codigo": "2081",
+    "produto": "- PISO PURE CZ BRILHO RETIFICADO 60X60",
+    "dimensions": "60x60",
+    "maior_lote": 13854.6,
+    "saldo_A": 13854.6,
+    "saldo_B": 387.0
+  },
+  {
+    "codigo": "2083",
+    "produto": "- PISO SONATTA CZ BRILHO RETIFICADO 60X60",
+    "dimensions": "60x60",
+    "maior_lote": 77.4,
+    "saldo_A": 77.4,
+    "saldo_B": 0.0
+  },
+  {
     "codigo": "2126",
     "produto": "- PISO TRANCOSO BG MATE RT 60X60",
     "dimensions": "60x60",
-    "maior_lote": 1780.2,
-    "saldo_A": 1780.2,
+    "maior_lote": 1548.0,
+    "saldo_A": 1548.0,
     "saldo_B": 0.0
   },
   {
@@ -4699,9 +4723,9 @@
     "codigo": "50232",
     "produto": "- PISO A GRANEL 61X121",
     "dimensions": "61x121",
-    "maior_lote": 399321.12,
-    "saldo_A": 402430.0,
-    "saldo_B": 4275.81
+    "maior_lote": 398882.33,
+    "saldo_A": 401991.21,
+    "saldo_B": 4216.03
   },
   {
     "codigo": "1892",
@@ -4715,24 +4739,24 @@
     "codigo": "1893",
     "produto": "- PISO ALAMEDA MR HD 61",
     "dimensions": null,
-    "maior_lote": 5218.2,
-    "saldo_A": 5218.2,
+    "maior_lote": 4014.0,
+    "saldo_A": 4014.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "5904",
     "produto": "- PISO APOLO EXT HD 61",
     "dimensions": null,
-    "maior_lote": 10516.68,
-    "saldo_A": 10596.96,
+    "maior_lote": 9151.92,
+    "saldo_A": 9151.92,
     "saldo_B": 0.0
   },
   {
     "codigo": "5791",
     "produto": "- PISO AVENIDA HD 61",
     "dimensions": null,
-    "maior_lote": 4816.8,
-    "saldo_A": 4816.8,
+    "maior_lote": 4495.68,
+    "saldo_A": 4495.68,
     "saldo_B": 0.0
   },
   {
@@ -4764,39 +4788,31 @@
     "produto": "- PISO BRANCO 61",
     "dimensions": null,
     "maior_lote": 28900.8,
-    "saldo_A": 57721.32,
-    "saldo_B": 80.28
+    "saldo_A": 55634.04,
+    "saldo_B": 160.56
   },
   {
     "codigo": "1899",
     "produto": "- PISO BRANCO ACETINADO 61",
     "dimensions": null,
-    "maior_lote": 1926.72,
-    "saldo_A": 1926.72,
+    "maior_lote": 1766.16,
+    "saldo_A": 1766.16,
     "saldo_B": 0.0
   },
   {
     "codigo": "5788",
     "produto": "- PISO CALACATTA HD 61",
     "dimensions": null,
-    "maior_lote": 401.4,
-    "saldo_A": 401.4,
+    "maior_lote": 160.56,
+    "saldo_A": 160.56,
     "saldo_B": 0.0
   },
   {
     "codigo": "5829",
     "produto": "- PISO CAMBRIDJE BG HD 61",
     "dimensions": null,
-    "maior_lote": 10275.84,
-    "saldo_A": 10275.84,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "5832",
-    "produto": "- PISO CAMBRIDJE CZ EXT HD 61",
-    "dimensions": null,
-    "maior_lote": 240.84,
-    "saldo_A": 240.84,
+    "maior_lote": 8268.84,
+    "saldo_A": 8268.84,
     "saldo_B": 0.0
   },
   {
@@ -4804,7 +4820,7 @@
     "produto": "- PISO CAMBRIDJE CZ HD 61",
     "dimensions": null,
     "maior_lote": 9473.04,
-    "saldo_A": 11480.04,
+    "saldo_A": 11158.92,
     "saldo_B": 0.0
   },
   {
@@ -4819,16 +4835,16 @@
     "codigo": "1646",
     "produto": "- PISO CARRARA CZ HD 61",
     "dimensions": null,
-    "maior_lote": 7947.72,
-    "saldo_A": 15895.44,
+    "maior_lote": 7466.04,
+    "saldo_A": 15172.92,
     "saldo_B": 0.0
   },
   {
     "codigo": "1652",
     "produto": "- PISO CARRARUS BG HD 61",
     "dimensions": null,
-    "maior_lote": 561.96,
-    "saldo_A": 561.96,
+    "maior_lote": 401.4,
+    "saldo_A": 401.4,
     "saldo_B": 0.0
   },
   {
@@ -4836,7 +4852,7 @@
     "produto": "- PISO CIMENTCOLOR BG HD 61",
     "dimensions": null,
     "maior_lote": 39738.6,
-    "saldo_A": 42387.84,
+    "saldo_A": 40782.24,
     "saldo_B": 0.0
   },
   {
@@ -4844,15 +4860,15 @@
     "produto": "- PISO CIMENTCOLOR CZ HD 61",
     "dimensions": null,
     "maior_lote": 38454.12,
-    "saldo_A": 79798.32,
+    "saldo_A": 77068.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "6021",
     "produto": "- PISO CITY HD 61",
     "dimensions": null,
-    "maior_lote": 7225.2,
-    "saldo_A": 7305.48,
+    "maior_lote": 6984.36,
+    "saldo_A": 7064.64,
     "saldo_B": 0.0
   },
   {
@@ -4875,8 +4891,8 @@
     "codigo": "1888",
     "produto": "- PISO ECOLOGIC MR HD 61",
     "dimensions": null,
-    "maior_lote": 12282.84,
-    "saldo_A": 12282.84,
+    "maior_lote": 11158.92,
+    "saldo_A": 11158.92,
     "saldo_B": 0.0
   },
   {
@@ -4892,15 +4908,15 @@
     "produto": "- PISO ETNA BG HD 61",
     "dimensions": null,
     "maior_lote": 3130.92,
-    "saldo_A": 4736.52,
+    "saldo_A": 3933.72,
     "saldo_B": 0.0
   },
   {
     "codigo": "2107",
     "produto": "- PISO ETNA CZ HD 61",
     "dimensions": null,
-    "maior_lote": 3050.64,
-    "saldo_A": 3452.04,
+    "maior_lote": 802.8,
+    "saldo_A": 1364.76,
     "saldo_B": 0.0
   },
   {
@@ -4916,7 +4932,7 @@
     "produto": "- PISO EVIDENCE CZ HD 61",
     "dimensions": null,
     "maior_lote": 9553.32,
-    "saldo_A": 17340.48,
+    "saldo_A": 15975.72,
     "saldo_B": 0.0
   },
   {
@@ -4931,16 +4947,16 @@
     "codigo": "3587",
     "produto": "- PISO FERRETE HD 61",
     "dimensions": null,
-    "maior_lote": 15574.32,
-    "saldo_A": 15574.32,
+    "maior_lote": 15172.92,
+    "saldo_A": 15172.92,
     "saldo_B": 0.0
   },
   {
     "codigo": "2087",
     "produto": "- PISO FINALLE HD 61",
     "dimensions": null,
-    "maior_lote": 4415.4,
-    "saldo_A": 5699.88,
+    "maior_lote": 4254.84,
+    "saldo_A": 5539.32,
     "saldo_B": 0.0
   },
   {
@@ -4948,7 +4964,7 @@
     "produto": "- PISO GALES HD 61",
     "dimensions": null,
     "maior_lote": 15734.88,
-    "saldo_A": 24967.08,
+    "saldo_A": 23682.6,
     "saldo_B": 0.0
   },
   {
@@ -4987,16 +5003,16 @@
     "codigo": "8999",
     "produto": "- PISO LAMINATA HD 61",
     "dimensions": null,
-    "maior_lote": 2568.96,
-    "saldo_A": 2568.96,
+    "maior_lote": 2488.68,
+    "saldo_A": 2488.68,
     "saldo_B": 0.0
   },
   {
     "codigo": "1677",
     "produto": "- PISO MALTA BG HD 61",
     "dimensions": null,
-    "maior_lote": 12603.96,
-    "saldo_A": 16457.4,
+    "maior_lote": 12042.0,
+    "saldo_A": 15654.6,
     "saldo_B": 0.0
   },
   {
@@ -5035,8 +5051,8 @@
     "codigo": "3464",
     "produto": "- PISO MORANA CL HD 61",
     "dimensions": null,
-    "maior_lote": 9071.64,
-    "saldo_A": 9071.64,
+    "maior_lote": 8429.4,
+    "saldo_A": 8429.4,
     "saldo_B": 0.0
   },
   {
@@ -5051,16 +5067,16 @@
     "codigo": "5778",
     "produto": "- PISO NAPOLE BG HD 61",
     "dimensions": null,
-    "maior_lote": 7466.04,
-    "saldo_A": 7466.04,
+    "maior_lote": 7305.48,
+    "saldo_A": 7305.48,
     "saldo_B": 0.0
   },
   {
     "codigo": "5774",
     "produto": "- PISO NAPOLE HD 61",
     "dimensions": null,
-    "maior_lote": 14209.56,
-    "saldo_A": 14209.56,
+    "maior_lote": 12443.4,
+    "saldo_A": 12443.4,
     "saldo_B": 0.0
   },
   {
@@ -5076,31 +5092,31 @@
     "produto": "- PISO OXFORD HD 61",
     "dimensions": null,
     "maior_lote": 4816.8,
-    "saldo_A": 6342.12,
+    "saldo_A": 6181.56,
     "saldo_B": 0.0
   },
   {
     "codigo": "1896",
     "produto": "- PISO PLENO HD 61",
     "dimensions": null,
-    "maior_lote": 3692.88,
-    "saldo_A": 3692.88,
+    "maior_lote": 3532.32,
+    "saldo_A": 3532.32,
     "saldo_B": 0.0
   },
   {
     "codigo": "1649",
     "produto": "- PISO SAFIRA HD 61",
     "dimensions": null,
-    "maior_lote": 561.96,
-    "saldo_A": 642.24,
+    "maior_lote": 321.12,
+    "saldo_A": 401.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "1890",
     "produto": "- PISO TAVOLA BG HD 61",
     "dimensions": null,
-    "maior_lote": 15413.76,
-    "saldo_A": 15654.6,
+    "maior_lote": 15012.36,
+    "saldo_A": 15012.36,
     "saldo_B": 0.0
   },
   {
@@ -5108,7 +5124,7 @@
     "produto": "- PISO TAVOLA MR HD 61",
     "dimensions": null,
     "maior_lote": 39016.08,
-    "saldo_A": 47686.32,
+    "saldo_A": 45037.08,
     "saldo_B": 0.0
   },
   {
@@ -5163,16 +5179,24 @@
     "codigo": "60013",
     "produto": "- PISO AVOLIO CINZA RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 1491.12,
-    "saldo_A": 1491.12,
-    "saldo_B": 313.92
+    "maior_lote": 549.36,
+    "saldo_A": 549.36,
+    "saldo_B": 0.0
+  },
+  {
+    "codigo": "60007",
+    "produto": "- PISO AVOLIO RT POLIDO 66X66",
+    "dimensions": "66x66",
+    "maior_lote": 0.0,
+    "saldo_A": 0.0,
+    "saldo_B": 78.48
   },
   {
     "codigo": "60006",
     "produto": "- PISO BEGE RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 2589.84,
-    "saldo_A": 2589.84,
+    "maior_lote": 392.4,
+    "saldo_A": 392.4,
     "saldo_B": 392.4
   },
   {
@@ -5195,8 +5219,8 @@
     "codigo": "50204",
     "produto": "- PISO BRANCO MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 4473.36,
-    "saldo_A": 11536.56,
+    "maior_lote": 4394.88,
+    "saldo_A": 11144.16,
     "saldo_B": 784.8
   },
   {
@@ -5212,15 +5236,15 @@
     "produto": "- PISO CALACATA BLUE MATE RT 66X66",
     "dimensions": "66x66",
     "maior_lote": 7848.0,
-    "saldo_A": 9339.12,
+    "saldo_A": 9182.16,
     "saldo_B": 0.0
   },
   {
     "codigo": "60015",
     "produto": "- PISO CALACATA RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 9260.64,
-    "saldo_A": 9260.64,
+    "maior_lote": 8632.8,
+    "saldo_A": 8632.8,
     "saldo_B": 0.0
   },
   {
@@ -5235,24 +5259,24 @@
     "codigo": "50311",
     "produto": "- PISO CORTONA CZ MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 8475.84,
-    "saldo_A": 9574.56,
+    "maior_lote": 8161.92,
+    "saldo_A": 8711.28,
     "saldo_B": 0.0
   },
   {
     "codigo": "50201",
     "produto": "- PISO DETROIT MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 3296.16,
-    "saldo_A": 4394.88,
+    "maior_lote": 3139.2,
+    "saldo_A": 3924.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "50223",
     "produto": "- PISO FIORDO MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 3767.04,
-    "saldo_A": 4159.44,
+    "maior_lote": 3374.64,
+    "saldo_A": 3531.6,
     "saldo_B": 0.0
   },
   {
@@ -5275,40 +5299,40 @@
     "codigo": "50200",
     "produto": "- PISO GRAFITE MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 11850.48,
-    "saldo_A": 14440.32,
+    "maior_lote": 11693.52,
+    "saldo_A": 14283.36,
     "saldo_B": 0.0
   },
   {
     "codigo": "60011",
     "produto": "- PISO GRAFITE RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 2903.76,
-    "saldo_A": 5729.04,
+    "maior_lote": 1412.64,
+    "saldo_A": 3845.52,
     "saldo_B": 470.88
   },
   {
     "codigo": "60028",
     "produto": "- PISO IMPERIUM DARK RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 3845.52,
-    "saldo_A": 3845.52,
+    "maior_lote": 2825.28,
+    "saldo_A": 2825.28,
     "saldo_B": 0.0
   },
   {
     "codigo": "60019",
     "produto": "- PISO INTENSY AZUL RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 1569.6,
-    "saldo_A": 1569.6,
+    "maior_lote": 1412.64,
+    "saldo_A": 1412.64,
     "saldo_B": 0.0
   },
   {
     "codigo": "60001",
     "produto": "- PISO LUNAR RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 1177.2,
-    "saldo_A": 1177.2,
+    "maior_lote": 1098.72,
+    "saldo_A": 1098.72,
     "saldo_B": 0.0
   },
   {
@@ -5331,8 +5355,8 @@
     "codigo": "50225",
     "produto": "- PISO MARMI DELUX MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 470.88,
-    "saldo_A": 706.32,
+    "maior_lote": 392.4,
+    "saldo_A": 627.84,
     "saldo_B": 0.0
   },
   {
@@ -5340,7 +5364,7 @@
     "produto": "- PISO MARMI DELUX RT POLIDO 66X66",
     "dimensions": "66x66",
     "maior_lote": 14675.76,
-    "saldo_A": 38062.8,
+    "saldo_A": 36571.68,
     "saldo_B": 0.0
   },
   {
@@ -5355,40 +5379,32 @@
     "codigo": "50209",
     "produto": "- PISO MILANO CZ BRILHO RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 2746.8,
-    "saldo_A": 2903.76,
+    "maior_lote": 2275.92,
+    "saldo_A": 2354.4,
     "saldo_B": 0.0
   },
   {
     "codigo": "50217",
     "produto": "- PISO MILANO CZ GRANILHADO RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 2197.44,
-    "saldo_A": 2432.88,
-    "saldo_B": 0.0
-  },
-  {
-    "codigo": "50203",
-    "produto": "- PISO MILANO CZ MATE RT 66X66",
-    "dimensions": "66x66",
-    "maior_lote": 863.28,
-    "saldo_A": 941.76,
+    "maior_lote": 1491.12,
+    "saldo_A": 1569.6,
     "saldo_B": 0.0
   },
   {
     "codigo": "60004",
     "produto": "- PISO MILANO CZ RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 1569.6,
-    "saldo_A": 1569.6,
+    "maior_lote": 1648.08,
+    "saldo_A": 1648.08,
     "saldo_B": 78.48
   },
   {
     "codigo": "50403",
     "produto": "- PISO ONIX ICE MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 3845.52,
-    "saldo_A": 4237.92,
+    "maior_lote": 3374.64,
+    "saldo_A": 3767.04,
     "saldo_B": 0.0
   },
   {
@@ -5396,8 +5412,8 @@
     "produto": "- PISO ONIX ICE RT POLIDO 66X66",
     "dimensions": "66x66",
     "maior_lote": 3531.6,
-    "saldo_A": 6592.32,
-    "saldo_B": 0.0
+    "saldo_A": 5493.6,
+    "saldo_B": 392.4
   },
   {
     "codigo": "60046",
@@ -5411,8 +5427,8 @@
     "codigo": "50231",
     "produto": "- PISO ROBLE DARK MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 1098.72,
-    "saldo_A": 1098.72,
+    "maior_lote": 1020.24,
+    "saldo_A": 1020.24,
     "saldo_B": 0.0
   },
   {
@@ -5443,8 +5459,8 @@
     "codigo": "60043",
     "produto": "- PISO SIRIUS GRAY RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 549.36,
-    "saldo_A": 863.28,
+    "maior_lote": 313.92,
+    "saldo_A": 313.92,
     "saldo_B": 0.0
   },
   {
@@ -5452,7 +5468,7 @@
     "produto": "- PISO SOLO GRANILHADO RT 66X66",
     "dimensions": "66x66",
     "maior_lote": 12085.92,
-    "saldo_A": 25506.0,
+    "saldo_A": 24328.8,
     "saldo_B": 78.48
   },
   {
@@ -5467,16 +5483,16 @@
     "codigo": "60024",
     "produto": "- PISO STATUARIO RT POLIDO 66X66",
     "dimensions": "66x66",
-    "maior_lote": 2040.48,
-    "saldo_A": 2040.48,
+    "maior_lote": 1726.56,
+    "saldo_A": 1726.56,
     "saldo_B": 78.48
   },
   {
     "codigo": "50310",
     "produto": "- PISO STONE BG MATE RT 66X66",
     "dimensions": "66x66",
-    "maior_lote": 6435.36,
-    "saldo_A": 6513.84,
+    "maior_lote": 6356.88,
+    "saldo_A": 6435.36,
     "saldo_B": 0.0
   },
   {
@@ -5528,6 +5544,14 @@
     "saldo_B": 0.0
   },
   {
+    "codigo": "80080",
+    "produto": "- PISO AMBAR CZ EXT RT 81X81",
+    "dimensions": "81x81",
+    "maior_lote": 4895.45,
+    "saldo_A": 5033.35,
+    "saldo_B": 413.7
+  },
+  {
     "codigo": "80077",
     "produto": "- PISO AMBAR MUSGO EXT RT 81X81",
     "dimensions": "81x81",
@@ -5547,8 +5571,8 @@
     "codigo": "80031",
     "produto": "- PISO ARAGUAIA CZ MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 3033.8,
-    "saldo_A": 3378.55,
+    "maior_lote": 3240.65,
+    "saldo_A": 3585.4,
     "saldo_B": 0.0
   },
   {
@@ -5563,16 +5587,16 @@
     "codigo": "80029",
     "produto": "- PISO ARAGUAIA MR MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 413.7,
-    "saldo_A": 413.7,
+    "maior_lote": 68.95,
+    "saldo_A": 68.95,
     "saldo_B": 0.0
   },
   {
     "codigo": "90009",
     "produto": "- PISO ATENAS BEGE RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 344.75,
-    "saldo_A": 344.75,
+    "maior_lote": 275.8,
+    "saldo_A": 275.8,
     "saldo_B": 0.0
   },
   {
@@ -5595,9 +5619,9 @@
     "codigo": "90031",
     "produto": "- PISO AVOLIO RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 551.6,
-    "saldo_A": 827.4,
-    "saldo_B": 137.9
+    "maior_lote": 344.75,
+    "saldo_A": 413.7,
+    "saldo_B": 0.0
   },
   {
     "codigo": "80026",
@@ -5627,24 +5651,24 @@
     "codigo": "80028",
     "produto": "- PISO CALACATA BIANCO MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 3999.1,
-    "saldo_A": 3999.1,
+    "maior_lote": 3033.8,
+    "saldo_A": 3033.8,
     "saldo_B": 0.0
   },
   {
     "codigo": "90020",
     "produto": "- PISO CALACATA BIANCO RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 9859.85,
-    "saldo_A": 9928.8,
+    "maior_lote": 8136.1,
+    "saldo_A": 8205.05,
     "saldo_B": 0.0
   },
   {
     "codigo": "80041",
     "produto": "- PISO CANELA CZ MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 2689.05,
-    "saldo_A": 2689.05,
+    "maior_lote": 2551.15,
+    "saldo_A": 2551.15,
     "saldo_B": 0.0
   },
   {
@@ -5659,16 +5683,16 @@
     "codigo": "80038",
     "produto": "- PISO CANELA MR MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 8342.95,
-    "saldo_A": 12824.7,
+    "maior_lote": 5378.1,
+    "saldo_A": 9032.45,
     "saldo_B": 0.0
   },
   {
     "codigo": "80066",
     "produto": "- PISO CLEANTEC CLEAR MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 344.75,
-    "saldo_A": 551.6,
+    "maior_lote": 206.85,
+    "saldo_A": 413.7,
     "saldo_B": 0.0
   },
   {
@@ -5699,32 +5723,40 @@
     "codigo": "80001",
     "produto": "- PISO CLEANTEC GREY MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 1861.65,
-    "saldo_A": 2689.05,
-    "saldo_B": 137.9
+    "maior_lote": 12066.25,
+    "saldo_A": 25511.5,
+    "saldo_B": 1241.1
   },
   {
     "codigo": "80097",
     "produto": "- PISO CLEANTEC GRIGIO EXT RT 81X81",
     "dimensions": "81x81",
     "maior_lote": 3240.65,
-    "saldo_A": 4068.05,
+    "saldo_A": 3861.2,
     "saldo_B": 0.0
   },
   {
     "codigo": "80056",
     "produto": "- PISO CLEANTEC SAND MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 3309.6,
-    "saldo_A": 4068.05,
-    "saldo_B": 0.0
+    "maior_lote": 1379.0,
+    "saldo_A": 1723.75,
+    "saldo_B": 206.85
+  },
+  {
+    "codigo": "80002",
+    "produto": "- PISO CLEANTEC SILVER MATE RT 81X81",
+    "dimensions": "81x81",
+    "maior_lote": 275.8,
+    "saldo_A": 413.7,
+    "saldo_B": 68.95
   },
   {
     "codigo": "80000",
     "produto": "- PISO CLEANTEC WHITE MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 5102.3,
-    "saldo_A": 5171.25,
+    "maior_lote": 68.95,
+    "saldo_A": 68.95,
     "saldo_B": 68.95
   },
   {
@@ -5736,27 +5768,19 @@
     "saldo_B": 0.0
   },
   {
-    "codigo": "90001",
-    "produto": "- PISO GOLDEN LUX RT POLIDO 81X81",
-    "dimensions": "81x81",
-    "maior_lote": 68.95,
-    "saldo_A": 68.95,
-    "saldo_B": 0.0
-  },
-  {
     "codigo": "80010",
     "produto": "- PISO ILUMINATO MATE RT 81X81",
     "dimensions": "81x81",
     "maior_lote": 11169.9,
-    "saldo_A": 15375.85,
+    "saldo_A": 15306.9,
     "saldo_B": 0.0
   },
   {
     "codigo": "80058",
     "produto": "- PISO INTUICAO MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 4205.95,
-    "saldo_A": 4205.95,
+    "maior_lote": 3861.2,
+    "saldo_A": 3861.2,
     "saldo_B": 0.0
   },
   {
@@ -5771,8 +5795,8 @@
     "codigo": "80018",
     "produto": "- PISO LOMBARDIA CINZA MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 12342.05,
-    "saldo_A": 12342.05,
+    "maior_lote": 11238.85,
+    "saldo_A": 11238.85,
     "saldo_B": 0.0
   },
   {
@@ -5787,32 +5811,32 @@
     "codigo": "90008",
     "produto": "- PISO MALI CINZA RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 17168.55,
-    "saldo_A": 17168.55,
+    "maior_lote": 16892.75,
+    "saldo_A": 16892.75,
     "saldo_B": 0.0
   },
   {
     "codigo": "80014",
     "produto": "- PISO MALI CZ MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 2137.45,
-    "saldo_A": 3516.45,
+    "maior_lote": 1447.95,
+    "saldo_A": 2551.15,
     "saldo_B": 0.0
   },
   {
     "codigo": "90011",
     "produto": "- PISO MESSINA RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 1861.65,
-    "saldo_A": 1861.65,
+    "maior_lote": 1379.0,
+    "saldo_A": 1379.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "80040",
     "produto": "- PISO MIAMI CL MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 896.35,
-    "saldo_A": 1241.1,
+    "maior_lote": 758.45,
+    "saldo_A": 827.4,
     "saldo_B": 0.0
   },
   {
@@ -5820,47 +5844,55 @@
     "produto": "- PISO MIAMI ESC MATE RT 81X81",
     "dimensions": "81x81",
     "maior_lote": 551.6,
-    "saldo_A": 620.55,
+    "saldo_A": 551.6,
     "saldo_B": 0.0
   },
   {
     "codigo": "80007",
     "produto": "- PISO MICHIGAN CLARO EXT RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 11583.6,
-    "saldo_A": 19237.05,
-    "saldo_B": 1103.2
+    "maior_lote": 12548.9,
+    "saldo_A": 19168.1,
+    "saldo_B": 1172.15
+  },
+  {
+    "codigo": "80024",
+    "produto": "- PISO MICHIGAN ESC EXT RT 81X81",
+    "dimensions": "81x81",
+    "maior_lote": 7101.85,
+    "saldo_A": 12135.2,
+    "saldo_B": 206.85
   },
   {
     "codigo": "90059",
     "produto": "- PISO MODERN RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 3861.2,
-    "saldo_A": 3861.2,
+    "maior_lote": 2068.5,
+    "saldo_A": 2068.5,
     "saldo_B": 0.0
   },
   {
     "codigo": "80006",
     "produto": "- PISO ONIX CRISTAL MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 29027.95,
-    "saldo_A": 29165.85,
+    "maior_lote": 25856.25,
+    "saldo_A": 25856.25,
     "saldo_B": 68.95
   },
   {
     "codigo": "90004",
     "produto": "- PISO ONIX CRISTAL RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 4688.6,
-    "saldo_A": 4688.6,
-    "saldo_B": 68.95
+    "maior_lote": 3240.65,
+    "saldo_A": 3240.65,
+    "saldo_B": 0.0
   },
   {
     "codigo": "80082",
     "produto": "- PISO OPALA NEGRO EXT RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 1861.65,
-    "saldo_A": 1861.65,
+    "maior_lote": 1516.9,
+    "saldo_A": 1516.9,
     "saldo_B": 0.0
   },
   {
@@ -5868,15 +5900,15 @@
     "produto": "- PISO PAMPULHA MATE RT 81X81",
     "dimensions": "81x81",
     "maior_lote": 7101.85,
-    "saldo_A": 8480.85,
+    "saldo_A": 8136.1,
     "saldo_B": 0.0
   },
   {
     "codigo": "80005",
     "produto": "- PISO PLACE BR MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 965.3,
-    "saldo_A": 1241.1,
+    "maior_lote": 413.7,
+    "saldo_A": 482.65,
     "saldo_B": 68.95
   },
   {
@@ -5884,23 +5916,23 @@
     "produto": "- PISO PLACE BR RT POLIDO 81X81",
     "dimensions": "81x81",
     "maior_lote": 3861.2,
-    "saldo_A": 7308.7,
+    "saldo_A": 7032.9,
     "saldo_B": 0.0
   },
   {
     "codigo": "90012",
     "produto": "- PISO PRIMUS RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 20891.85,
-    "saldo_A": 20891.85,
+    "maior_lote": 16203.25,
+    "saldo_A": 16203.25,
     "saldo_B": 0.0
   },
   {
     "codigo": "90041",
     "produto": "- PISO REALEZA GOLD RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 5102.3,
-    "saldo_A": 5791.8,
+    "maior_lote": 3654.35,
+    "saldo_A": 4343.85,
     "saldo_B": 0.0
   },
   {
@@ -5916,7 +5948,7 @@
     "produto": "- PISO SALINAS BG MATE RT 81X81",
     "dimensions": "81x81",
     "maior_lote": 2137.45,
-    "saldo_A": 4137.0,
+    "saldo_A": 3447.5,
     "saldo_B": 0.0
   },
   {
@@ -5932,55 +5964,55 @@
     "produto": "- PISO SALINAS CZ MATE RT 81X81",
     "dimensions": "81x81",
     "maior_lote": 2206.4,
-    "saldo_A": 3309.6,
+    "saldo_A": 2758.0,
     "saldo_B": 0.0
   },
   {
     "codigo": "80045",
     "produto": "- PISO SELENE GREY MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 68.95,
-    "saldo_A": 238.37,
-    "saldo_B": 0.0
+    "maior_lote": 17099.6,
+    "saldo_A": 18579.07,
+    "saldo_B": 1447.95
   },
   {
     "codigo": "90037",
     "produto": "- PISO SELENE GREY RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 2551.15,
-    "saldo_A": 2551.15,
+    "maior_lote": 1792.7,
+    "saldo_A": 1792.7,
     "saldo_B": 0.0
   },
   {
     "codigo": "80089",
     "produto": "- PISO TORONTO GRIS MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 2068.5,
-    "saldo_A": 2228.07,
+    "maior_lote": 1930.6,
+    "saldo_A": 2090.17,
     "saldo_B": 0.0
   },
   {
     "codigo": "90066",
     "produto": "- PISO TORONTO GRIS RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 9239.3,
-    "saldo_A": 9239.3,
+    "maior_lote": 8963.5,
+    "saldo_A": 8963.5,
     "saldo_B": 0.0
   },
   {
     "codigo": "80060",
     "produto": "- PISO TRAVERTINO CZ MATE RT 81X81",
     "dimensions": "81x81",
-    "maior_lote": 1103.2,
-    "saldo_A": 1103.2,
+    "maior_lote": 206.85,
+    "saldo_A": 206.85,
     "saldo_B": 0.0
   },
   {
     "codigo": "90047",
     "produto": "- PISO VENATO BG RT POLIDO 81X81",
     "dimensions": "81x81",
-    "maior_lote": 9239.3,
-    "saldo_A": 9239.3,
+    "maior_lote": 7791.35,
+    "saldo_A": 7791.35,
     "saldo_B": 0.0
   },
   {
@@ -5988,8 +6020,8 @@
     "produto": "- PISO A GRANEL 83x83",
     "dimensions": "83x83",
     "maior_lote": 0.0,
-    "saldo_A": 381902.15,
-    "saldo_B": 3189.87
+    "saldo_A": 352548.95,
+    "saldo_B": 2842.11
   },
   {
     "codigo": "50247",
@@ -6003,8 +6035,8 @@
     "codigo": "50340",
     "produto": "- AMOSTRAS FORMIGRES PREMIUM 88X88",
     "dimensions": "88x88",
-    "maior_lote": 74.24,
-    "saldo_A": 74.24,
+    "maior_lote": 64.96,
+    "saldo_A": 64.96,
     "saldo_B": 0.0
   },
   {
@@ -6043,17 +6075,25 @@
     "codigo": "50330",
     "produto": "- PISO ARENITO BG MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 1336.32,
-    "saldo_A": 2004.48,
+    "maior_lote": 584.64,
+    "saldo_A": 584.64,
     "saldo_B": 0.0
   },
   {
     "codigo": "50331",
     "produto": "- PISO ARENITO CZ MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 7683.84,
-    "saldo_A": 8017.92,
+    "maior_lote": 6932.16,
+    "saldo_A": 7266.24,
     "saldo_B": 0.0
+  },
+  {
+    "codigo": "60322",
+    "produto": "- PISO AVOLIO CZ RT POLIDO 88X88",
+    "dimensions": "88x88",
+    "maior_lote": 2505.6,
+    "saldo_A": 8936.64,
+    "saldo_B": 1252.8
   },
   {
     "codigo": "50324",
@@ -6067,33 +6107,33 @@
     "codigo": "60332",
     "produto": "- PISO BRANCO RT POLIDO 88X88",
     "dimensions": "88x88",
-    "maior_lote": 3257.28,
-    "saldo_A": 5428.8,
-    "saldo_B": 0.0
+    "maior_lote": 4677.12,
+    "saldo_A": 10690.56,
+    "saldo_B": 417.6
   },
   {
     "codigo": "60341",
     "produto": "- PISO CALACATA LUX RT POLIDO 88X88",
     "dimensions": "88x88",
-    "maior_lote": 8519.04,
-    "saldo_A": 8519.04,
+    "maior_lote": 8101.44,
+    "saldo_A": 8101.44,
     "saldo_B": 0.0
   },
   {
     "codigo": "50320",
     "produto": "- PISO CEDRO MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 11609.28,
-    "saldo_A": 17372.16,
+    "maior_lote": 11442.24,
+    "saldo_A": 13279.68,
     "saldo_B": 0.0
   },
   {
     "codigo": "50312",
     "produto": "- PISO CEMENT CLEAR MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 35161.92,
-    "saldo_A": 69572.16,
-    "saldo_B": 2589.12
+    "maior_lote": 32990.4,
+    "saldo_A": 66565.44,
+    "saldo_B": 2255.04
   },
   {
     "codigo": "50470",
@@ -6108,15 +6148,15 @@
     "produto": "- PISO CEMENT GRIGIO MATE RT 88X88",
     "dimensions": "88x88",
     "maior_lote": 24805.44,
-    "saldo_A": 49193.28,
+    "saldo_A": 48274.56,
     "saldo_B": 835.2
   },
   {
     "codigo": "50326",
     "produto": "- PISO CLASSIC BG MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 2589.12,
-    "saldo_A": 3090.24,
+    "maior_lote": 2338.56,
+    "saldo_A": 2839.68,
     "saldo_B": 0.0
   },
   {
@@ -6131,17 +6171,25 @@
     "codigo": "50329",
     "produto": "- PISO ESSENCIAL BG MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 2171.52,
-    "saldo_A": 2255.04,
+    "maior_lote": 1670.4,
+    "saldo_A": 1753.92,
     "saldo_B": 0.0
   },
   {
     "codigo": "50327",
     "produto": "- PISO ESSENCIAL CZ MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 7099.2,
-    "saldo_A": 8769.6,
+    "maior_lote": 5929.92,
+    "saldo_A": 6848.64,
     "saldo_B": 0.0
+  },
+  {
+    "codigo": "60353",
+    "produto": "- PISO ESSENCIAL CZ RT POLIDO 88X88",
+    "dimensions": "88x88",
+    "maior_lote": 9938.88,
+    "saldo_A": 9938.88,
+    "saldo_B": 1002.24
   },
   {
     "codigo": "60397",
@@ -6155,8 +6203,8 @@
     "codigo": "50335",
     "produto": "- PISO GRANILITE MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 7266.24,
-    "saldo_A": 13363.2,
+    "maior_lote": 7099.2,
+    "saldo_A": 13196.16,
     "saldo_B": 835.2
   },
   {
@@ -6171,8 +6219,8 @@
     "codigo": "50334",
     "produto": "- PISO JEQUITIBA MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 4593.6,
-    "saldo_A": 6180.48,
+    "maior_lote": 4426.56,
+    "saldo_A": 5762.88,
     "saldo_B": 0.0
   },
   {
@@ -6203,8 +6251,8 @@
     "codigo": "50328",
     "produto": "- PISO MODERN MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 4593.6,
-    "saldo_A": 4760.64,
+    "maior_lote": 3591.36,
+    "saldo_A": 3591.36,
     "saldo_B": 0.0
   },
   {
@@ -6213,7 +6261,7 @@
     "dimensions": "88x88",
     "maior_lote": 1419.84,
     "saldo_A": 2171.52,
-    "saldo_B": 167.04
+    "saldo_B": 0.0
   },
   {
     "codigo": "60356",
@@ -6227,48 +6275,64 @@
     "codigo": "50318",
     "produto": "- PISO PERSA BEGE MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 4844.16,
-    "saldo_A": 8268.48,
+    "maior_lote": 4259.52,
+    "saldo_A": 6598.08,
     "saldo_B": 167.04
+  },
+  {
+    "codigo": "60326",
+    "produto": "- PISO PERSA BEGE RT POLIDO 88X88",
+    "dimensions": "88x88",
+    "maior_lote": 2923.2,
+    "saldo_A": 2923.2,
+    "saldo_B": 167.04
+  },
+  {
+    "codigo": "60327",
+    "produto": "- PISO PERSA CINZA RT POLIDO 88X88",
+    "dimensions": "88x88",
+    "maior_lote": 167.04,
+    "saldo_A": 167.04,
+    "saldo_B": 0.0
   },
   {
     "codigo": "50319",
     "produto": "- PISO PERSA CZ MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 15367.68,
-    "saldo_A": 18708.48,
+    "maior_lote": 13697.28,
+    "saldo_A": 14031.36,
     "saldo_B": 584.64
   },
   {
     "codigo": "60368",
     "produto": "- PISO PIGUES RT POLIDO 88X88",
     "dimensions": "88x88",
-    "maior_lote": 417.6,
-    "saldo_A": 417.6,
+    "maior_lote": 250.56,
+    "saldo_A": 250.56,
     "saldo_B": 0.0
   },
   {
     "codigo": "50333",
     "produto": "- PISO RUBI CZ MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 8602.56,
-    "saldo_A": 8686.08,
+    "maior_lote": 8184.96,
+    "saldo_A": 8268.48,
     "saldo_B": 167.04
   },
   {
     "codigo": "60321",
     "produto": "- PISO RUBI RT POLIDO 88X88",
     "dimensions": "88x88",
-    "maior_lote": 10105.92,
-    "saldo_A": 10105.92,
-    "saldo_B": 417.6
+    "maior_lote": 7099.2,
+    "saldo_A": 7099.2,
+    "saldo_B": 334.08
   },
   {
     "codigo": "60358",
     "produto": "- PISO SANTORINI RT POLIDO 88X88",
     "dimensions": "88x88",
-    "maior_lote": 3758.4,
-    "saldo_A": 3758.4,
+    "maior_lote": 3674.88,
+    "saldo_A": 3674.88,
     "saldo_B": 0.0
   },
   {
@@ -6283,16 +6347,16 @@
     "codigo": "50338",
     "produto": "- PISO TRAVERTINO BG MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 3424.32,
-    "saldo_A": 4343.04,
+    "maior_lote": 1503.36,
+    "saldo_A": 1753.92,
     "saldo_B": 167.04
   },
   {
     "codigo": "50356",
     "produto": "- PISO TRAVERTINO CZ MATE RT 88X88",
     "dimensions": "88x88",
-    "maior_lote": 3841.92,
-    "saldo_A": 8686.08,
+    "maior_lote": 3591.36,
+    "saldo_A": 8435.52,
     "saldo_B": 0.0
   },
   {
@@ -6307,9 +6371,9 @@
     "codigo": "50314",
     "produto": "- PISO A GRANEL 89x89",
     "dimensions": "89x89",
-    "maior_lote": 124519.26,
-    "saldo_A": 124662.06,
-    "saldo_B": 1868.3
+    "maior_lote": 134467.5,
+    "saldo_A": 134824.5,
+    "saldo_B": 2225.3
   },
   {
     "codigo": "000035099",

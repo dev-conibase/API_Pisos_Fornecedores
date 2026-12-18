@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 // Data da última atualização
-const customLastUpdated = "16/12/2026";
+const customLastUpdated = "18/12/2026";
 
 export default function handler(req, res) {
   const { produto } = req.query;
