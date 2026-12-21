@@ -1,1094 +1,1171 @@
 [
   {
     "dimensions": "18,00x113,00",
-    "produto": "IAC 918007",
+    "produto": "BAC 818001",
     "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "18,00x113,00",
-    "produto": "IAC 918008",
+    "produto": "BAC 818002",
+    "LD": "LD",
+    "saldo": "288,26",
+    "previsao": ""
+  },
+  {
+    "dimensions": "18,00x113,00",
+    "produto": "BAC 818006",
     "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "18,00x113,00",
-    "produto": "IAC 918010",
+    "produto": "BAC 818007",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "18,00x113,00",
+    "produto": "BAC 818009",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "18,00x113,00",
-    "produto": "IAC 918011",
+    "produto": "BAC 818010",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "18,00x113,00",
-    "produto": "IRU 918009",
+    "produto": "BRU 818003",
     "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
+    "dimensions": "18,00x113,00",
+    "produto": "BRU 818008",
+    "LD": "LE",
+    "saldo": "4.346,23",
+    "previsao": ""
+  },
+  {
     "dimensions": "31,50x56,90",
-    "produto": "RT 060072",
+    "produto": "RT 040065",
     "LD": "LA",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "31,50x56,90",
-    "produto": "RT 060131",
+    "produto": "RT 040127",
     "LD": "LA",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "31,50x56,90",
-    "produto": "RT 060133",
+    "produto": "RT 040129",
     "LD": "LA",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "31,50x56,90",
-    "produto": "RT 060178",
-    "LD": "LA",
-    "saldo": "370,47",
-    "previsao": ""
-  },
-  {
-    "dimensions": "31,50x56,90",
-    "produto": "RT 060180",
+    "produto": "RT 040172",
     "LD": "LA",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "31,50x56,90",
-    "produto": "RT 060182",
+    "produto": "RT 40173",
     "LD": "LA",
-    "saldo": "48,93",
+    "saldo": "514,93",
     "previsao": ""
   },
   {
     "dimensions": "31,50x56,90",
-    "produto": "RT 060184",
-    "LD": "LC",
-    "saldo": "SIM",
+    "produto": "RT 40174",
+    "LD": "LA",
+    "saldo": "97,86",
     "previsao": ""
   },
   {
     "dimensions": "31,50x56,90",
-    "produto": "RT 60188",
-    "LD": "LA",
-    "saldo": "0,00",
-    "previsao": ""
-  },
-  {
-    "dimensions": "31,50x56,90",
-    "produto": "RT 60189",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "SIM 060027",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "SIM 060107",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060063",
-    "LD": "LA",
-    "saldo": "2,02",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060077",
-    "LD": "LA",
-    "saldo": "14,14",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060123",
-    "LD": "LA",
-    "saldo": "3.369,36",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060141",
-    "LD": "LA",
-    "saldo": "2.056,36",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060147",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060163",
+    "produto": "RT 40176",
     "LD": "LA",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "32,00x58,00",
-    "produto": "HD 060169",
+    "produto": "SIM 040015",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "SIM 040055",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "SIM 040081",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "SIM 040123",
+    "LD": "LA",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040061",
+    "LD": "LA",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040071",
+    "LD": "LA",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040072",
+    "LD": "LA",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040117",
+    "LD": "LA",
+    "saldo": "3.510,76",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040120",
+    "LD": "LA",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040137",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040156",
     "LD": "LA",
     "saldo": "143,42",
     "previsao": ""
   },
   {
     "dimensions": "32,00x58,00",
-    "produto": "HD 060170",
+    "produto": "HD 040160",
+    "LD": "LA",
+    "saldo": "4.472,28",
+    "previsao": ""
+  },
+  {
+    "dimensions": "32,00x58,00",
+    "produto": "HD 040161",
     "LD": "LA",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "32,00x58,00",
-    "produto": "HD 060175",
+    "produto": "HD 040175",
     "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060181",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "32,00x58,00",
-    "produto": "HD 060190",
-    "LD": "LA",
-    "saldo": "3.537,02",
+    "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "38,00x74,50",
-    "produto": "IPR 938000",
+    "produto": "BPR 838.004",
+    "LD": "LB",
+    "saldo": "736,56",
+    "previsao": ""
+  },
+  {
+    "dimensions": "38,00x74,50",
+    "produto": "BPR 838000",
     "LD": "LC",
-    "saldo": "9,90",
+    "saldo": "5,94",
     "previsao": ""
   },
   {
     "dimensions": "38,00x74,50",
-    "produto": "IPR 938002",
+    "produto": "BPR 838001",
     "LD": "LA",
-    "saldo": "35,64",
+    "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "38,00x74,50",
-    "produto": "IPR 938006",
+    "produto": "BPR 838007",
     "LD": "LA",
-    "saldo": "788,04",
+    "saldo": "764,28",
     "previsao": ""
   },
   {
     "dimensions": "39,00x75,50",
-    "produto": "IAC 939.010",
-    "LD": "LA",
-    "saldo": "2,06",
-    "previsao": ""
-  },
-  {
-    "dimensions": "39,00x75,50",
-    "produto": "IAC 939002",
+    "produto": "BAC 839002",
     "LD": "LD",
     "saldo": "4,12",
     "previsao": ""
   },
   {
     "dimensions": "39,00x75,50",
-    "produto": "IAC 939005",
+    "produto": "BAC 839014",
+    "LD": "LA",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "39,00x75,50",
+    "produto": "BAC 839017",
+    "LD": "LA",
+    "saldo": "1.240,12",
+    "previsao": ""
+  },
+  {
+    "dimensions": "39,00x75,50",
+    "produto": "BAC 839021",
+    "LD": "LA",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "39,00x75,50",
+    "produto": "BAC 839023",
     "LD": "LA",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "39,00x75,50",
-    "produto": "IAC 939012",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "39,00x75,50",
-    "produto": "IAC 939013",
-    "LD": "LA",
-    "saldo": "117,42",
-    "previsao": ""
-  },
-  {
-    "dimensions": "39,00x75,50",
-    "produto": "IAC 939018",
-    "LD": "LA",
-    "saldo": "4,12",
-    "previsao": ""
-  },
-  {
-    "dimensions": "39,00x75,50",
-    "produto": "IBR 939003",
+    "produto": "BBR 839003",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "39,00x75,50",
-    "produto": "IBR 939019",
+    "produto": "BRU 839.022",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "39,00x75,50",
+    "produto": "BRU 839005",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "39,00x75,50",
+    "produto": "BRU 839013",
+    "LD": "LA",
+    "saldo": "103,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "39,00x75,50",
+    "produto": "BRU 839018",
+    "LD": "LA",
+    "saldo": "39,14",
+    "previsao": ""
+  },
+  {
+    "dimensions": "39,00x75,50",
+    "produto": "BRU 839019",
     "LD": "LA",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "39,00x75,50",
-    "produto": "IRU 939016",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "39,00x75,50",
-    "produto": "IRU 939017",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "39,00x75,50",
-    "produto": "IRU 939020",
+    "produto": "BRU 839020",
     "LD": "LA",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "45,50x45,50",
-    "produto": "linha 045191",
+    "produto": "SIM 020104",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "ISD 960009",
+    "produto": "BSD 860009",
     "LD": "LA",
-    "saldo": "SIM",
+    "saldo": "100,00",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IAC 960.021",
-    "LD": "LA",
-    "saldo": "1.419,33",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IAC 960002",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IAC 960005",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IAC 960008",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IAC 960013",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IAC 960014",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IRU 960017",
-    "LD": "LE",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IRU 960018",
-    "LD": "LA",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IRU 960019",
-    "LD": "LE",
-    "saldo": "0,00",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IRU 960020",
-    "LD": "LA",
-    "saldo": "0,00",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IRU 960022",
-    "LD": "LA",
-    "saldo": "920,92",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913001",
-    "LD": "LC",
-    "saldo": "4.361,72",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913002",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913003",
-    "LD": "LC",
-    "saldo": "2.309,89",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913004",
-    "LD": "LC",
-    "saldo": "0,00",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913005",
-    "LD": "LC",
-    "saldo": "0,00",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913007",
+    "produto": "BSD 860011",
     "LD": "LB",
-    "saldo": "822,25",
+    "saldo": "2.505,00",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913010",
-    "LD": "LB",
+    "produto": "BAC 860002",
+    "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913011",
-    "LD": "LB",
-    "saldo": "22,77",
+    "produto": "BAC 860005",
+    "LD": "LD",
+    "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913012",
-    "LD": "LC",
-    "saldo": "4.756,40",
+    "produto": "BAC 860007",
+    "LD": "LD",
+    "saldo": "10,12",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913013",
-    "LD": "LC",
+    "produto": "BAC 860014",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BAC 860015",
+    "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913014",
-    "LD": "LB",
-    "saldo": "1.581,25",
+    "produto": "BAC 860017",
+    "LD": "LD",
+    "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913017",
+    "produto": "BAC 860018",
     "LD": "LA",
-    "saldo": "3.468,63",
+    "saldo": "1.386,44",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913018",
-    "LD": "LA",
-    "saldo": "2.322,54",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913019",
-    "LD": "LA",
-    "saldo": "1.186,57",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913020",
-    "LD": "LA",
-    "saldo": "1.206,81",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,00x113,00",
-    "produto": "IPR 913021",
-    "LD": "LB",
+    "produto": "BRU 860013",
+    "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913022",
+    "produto": "BRU 860016",
     "LD": "LA",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913023",
+    "produto": "BRU 860019",
     "LD": "LA",
-    "saldo": "1.148,62",
+    "saldo": "809,60",
     "previsao": ""
   },
   {
     "dimensions": "56,00x113,00",
-    "produto": "IPR 913024",
+    "produto": "BPR 813000",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813001",
+    "LD": "LC",
+    "saldo": "3.754,52",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813003",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813004",
+    "LD": "LB",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813009",
+    "LD": "LC",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813010",
+    "LD": "LC",
+    "saldo": "2,53",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813013",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813016",
+    "LD": "LC",
+    "saldo": "2.729,87",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813018",
+    "LD": "LA",
+    "saldo": "3.423,09",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813019",
+    "LD": "LA",
+    "saldo": "2.269,41",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813020",
+    "LD": "LA",
+    "saldo": "1.133,44",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813021",
+    "LD": "LA",
+    "saldo": "1.100,55",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813023",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813024",
+    "LD": "LA",
+    "saldo": "1.135,97",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813025",
+    "LD": "LC",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813027",
+    "LD": "LA",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,00x113,00",
+    "produto": "BPR 813029",
     "LD": "LC",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090043",
+    "produto": "RT 057051",
     "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090044",
+    "produto": "RT 057052",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090046",
+    "produto": "RT 057054",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090049",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,90x56,90",
-    "produto": "RT 090051",
+    "produto": "RT 057064",
     "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090055",
+    "produto": "RT 057068",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090063",
+    "produto": "RT 057073",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090067",
+    "produto": "RT 057074",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,90x56,90",
+    "produto": "RT 057076",
     "LD": "LD",
-    "saldo": "SIM",
+    "saldo": "3.291,50",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090074",
+    "produto": "RT 057088",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090076",
+    "produto": "RT 057092",
     "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090087",
+    "produto": "RT 057104",
     "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090089",
+    "produto": "RT 057105",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "56,90x56,90",
-    "produto": "RT 090091",
+    "produto": "RT 057125",
+    "LD": "LC",
+    "saldo": "90,80",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,90x56,90",
+    "produto": "RT 057134",
+    "LD": "LE",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,90x56,90",
+    "produto": "RT 057135",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,90x56,90",
+    "produto": "RT 057136",
+    "LD": "LC",
+    "saldo": "56,75",
+    "previsao": ""
+  },
+  {
+    "dimensions": "56,90x56,90",
+    "produto": "RT 057137",
+    "LD": "LC",
+    "saldo": "3.005,48",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "SIM 057001",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057117",
+    "LD": "LD",
+    "saldo": "586,96",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057004",
+    "LD": "LC",
+    "saldo": "679,76",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057013",
+    "LD": "LF",
+    "saldo": "81,20",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057026",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057027",
+    "LD": "LE",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057043",
+    "LD": "LC",
+    "saldo": "904,80",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057044",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057048",
+    "LD": "LB",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057049",
+    "LD": "LB",
+    "saldo": "53,36",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057050",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057055",
+    "LD": "LD",
+    "saldo": "11,60",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057056",
+    "LD": "LE",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057090",
     "LD": "LF",
     "saldo": "SIM",
     "previsao": ""
   },
   {
-    "dimensions": "56,90x56,90",
-    "produto": "RT 090110",
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057100",
     "LD": "LD",
-    "saldo": "SIM",
+    "saldo": "65,56",
     "previsao": ""
   },
   {
-    "dimensions": "56,90x56,90",
-    "produto": "RT 090111",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,90x56,90",
-    "produto": "RT 090115",
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057103",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
-    "dimensions": "56,90x56,90",
-    "produto": "RT 090118",
-    "LD": "LE",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,90x56,90",
-    "produto": "RT 090121",
-    "LD": "LC",
-    "saldo": "726,40",
-    "previsao": ""
-  },
-  {
-    "dimensions": "56,90x56,90",
-    "produto": "RT 90120",
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057107",
     "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "SIM 090001",
+    "produto": "HD 057110",
     "LD": "LC",
-    "saldo": "SIM",
+    "saldo": "132,24",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090098",
-    "LD": "LD",
-    "saldo": "802,72",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090003",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090012",
+    "produto": "HD 057111",
     "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090015",
+    "produto": "HD 057112",
     "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090025",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090039",
+    "produto": "HD 057113",
     "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090040",
-    "LD": "LC",
-    "saldo": "1.907,04",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090042",
-    "LD": "LB",
-    "saldo": "139,20",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090047",
-    "LD": "LD",
-    "saldo": "74,24",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090061",
+    "produto": "HD 057124",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090083",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090092",
-    "LD": "LC",
-    "saldo": "1.141,44",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090094",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090095",
-    "LD": "LE",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090096",
-    "LD": "LE",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090116",
-    "LD": "LB",
+    "produto": "HD 057130",
+    "LD": "LF",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090117",
+    "produto": "HD 057132",
     "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090122",
+    "produto": "HD 057133",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "58,00x58,00",
+    "produto": "HD 057138",
     "LD": "LE",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "58,00x58,00",
-    "produto": "HD 090123",
-    "LD": "LE",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "58,00x58,00",
-    "produto": "HD 090124",
+    "produto": "HD 057139",
     "LD": "LD",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
-    "produto": "IPR 974.010",
-    "LD": "LB",
-    "saldo": "0,00",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974.011",
-    "LD": "LC",
-    "saldo": "3.298,92",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974000",
-    "LD": "LC",
-    "saldo": "284,16",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974005",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974006",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974008",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974013",
-    "LD": "LC",
-    "saldo": "623,82",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974014",
-    "LD": "LC",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "74,50x74,50",
-    "produto": "IPR 974020",
+    "produto": "BPR 874000",
     "LD": "LC",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
-    "produto": "IPR 974021",
+    "produto": "BPR 874003",
     "LD": "LC",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "74,50x74,50",
-    "produto": "IPR 974022",
+    "produto": "BPR 874007",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "74,50x74,50",
+    "produto": "BPR 874008",
+    "LD": "LC",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "74,50x74,50",
+    "produto": "BPR 874009",
+    "LD": "LC",
+    "saldo": "197,58",
+    "previsao": ""
+  },
+  {
+    "dimensions": "74,50x74,50",
+    "produto": "BPR 874010",
+    "LD": "LC",
+    "saldo": "193,14",
+    "previsao": ""
+  },
+  {
+    "dimensions": "74,50x74,50",
+    "produto": "BPR 874019",
+    "LD": "LC",
+    "saldo": "13,32",
+    "previsao": ""
+  },
+  {
+    "dimensions": "74,50x74,50",
+    "produto": "BPR 874020",
+    "LD": "LC",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "74,50x74,50",
+    "produto": "BPR 874023",
+    "LD": "LC",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875000",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875007",
+    "LD": "LD",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875011",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875014",
+    "LD": "LD",
+    "saldo": "38,76",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875016",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875019",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875024",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875027",
+    "LD": "LD",
+    "saldo": "4.220,28",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875029",
+    "LD": "LD",
+    "saldo": "70,68",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875030",
+    "LD": "LD",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875031",
+    "LD": "LD",
+    "saldo": "250,80",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875035",
+    "LD": "LD",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875037",
+    "LD": "LD",
+    "saldo": "0,00",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BAC 875038",
     "LD": "LB",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "75,50x75,50",
-    "produto": "IAC 975000",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975003",
-    "LD": "LD",
-    "saldo": "2.984,52",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975004",
-    "LD": "LD",
-    "saldo": "1.906,08",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975006",
-    "LD": "LD",
-    "saldo": "4.979,52",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975008",
-    "LD": "LD",
-    "saldo": "3.693,20",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975010",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975011",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975012",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975014",
-    "LD": "LD",
-    "saldo": "79,80",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975015",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975016",
-    "LD": "LD",
-    "saldo": "72,96",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975018",
+    "produto": "BAC 875039",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "75,50x75,50",
-    "produto": "IAC 975022",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975023",
-    "LD": "LD",
-    "saldo": "52,44",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975025",
-    "LD": "LD",
-    "saldo": "SIM",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975026",
-    "LD": "LD",
-    "saldo": "212,04",
-    "previsao": ""
-  },
-  {
-    "dimensions": "75,50x75,50",
-    "produto": "IAC 975031",
+    "produto": "BAC 875041",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "75,50x75,50",
-    "produto": "IRU 975017",
-    "LD": "LE",
-    "saldo": "3.121,32",
+    "produto": "BAC 875042",
+    "LD": "LD",
+    "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "75,50x75,50",
-    "produto": "IRU 975024",
+    "produto": "BRU 875002",
     "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "75,50x75,50",
-    "produto": "IRU 975027",
+    "produto": "BRU 875020",
     "LD": "LE",
-    "saldo": "0,00",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BRU 875023",
+    "LD": "LE",
+    "saldo": "4.295,52",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BRU 875025",
+    "LD": "LE",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BRU 875032",
+    "LD": "LE",
+    "saldo": "SIM",
+    "previsao": ""
+  },
+  {
+    "dimensions": "75,50x75,50",
+    "produto": "BRU 875033",
+    "LD": "LE",
+    "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IAC 991.003",
+    "produto": "BAC 891000",
+    "LD": "LD",
+    "saldo": "68,60",
+    "previsao": ""
+  },
+  {
+    "dimensions": "90,50x90,50",
+    "produto": "BAC 891003",
     "LD": "LD",
     "saldo": "1.673,35",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IAC 991.017",
+    "produto": "BAC 891004",
+    "LD": "LD",
+    "saldo": "186,20",
+    "previsao": ""
+  },
+  {
+    "dimensions": "90,50x90,50",
+    "produto": "BAC 891008",
+    "LD": "LD",
+    "saldo": "149,45",
+    "previsao": ""
+  },
+  {
+    "dimensions": "90,50x90,50",
+    "produto": "BAC 891009",
+    "LD": "LD",
+    "saldo": "46,55",
+    "previsao": ""
+  },
+  {
+    "dimensions": "90,50x90,50",
+    "produto": "BAC 891011",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IAC 991001",
+    "produto": "BAC 891012",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IAC 991006",
+    "produto": "BAC 891013",
     "LD": "LD",
     "saldo": "0,00",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IAC 991010",
-    "LD": "LD",
-    "saldo": "95,55",
+    "produto": "BRU 891006",
+    "LD": "LE",
+    "saldo": "1.174,00",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IAC 991011",
-    "LD": "LD",
-    "saldo": "0,00",
-    "previsao": ""
-  },
-  {
-    "dimensions": "90,50x90,50",
-    "produto": "IAC 991012",
-    "LD": "LD",
+    "produto": "BRU 891010",
+    "LD": "LE",
     "saldo": "SIM",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IRU 991009",
-    "LD": "LE",
-    "saldo": "1.881,60",
+    "produto": "BPR 890001",
+    "LD": "LC",
+    "saldo": "4.375,70",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IPR 990003",
+    "produto": "BPR 890003",
     "LD": "LC",
     "saldo": "350,35",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IPR 990006",
+    "produto": "BPR 890005",
     "LD": "LC",
-    "saldo": "SIM",
+    "saldo": "1.891,40",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IPR 990009",
+    "produto": "BPR 890006",
     "LD": "LC",
-    "saldo": "SIM",
+    "saldo": "482,65",
     "previsao": ""
   },
   {
     "dimensions": "90,50x90,50",
-    "produto": "IPR 990010",
+    "produto": "BPR 890008",
     "LD": "LC",
-    "saldo": "SIM",
+    "saldo": "19,60",
+    "previsao": ""
+  },
+  {
+    "dimensions": "90,50x90,50",
+    "produto": "BPR 890009",
+    "LD": "LC",
+    "saldo": "1.269,10",
     "previsao": ""
   }
 ]
